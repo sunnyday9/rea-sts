@@ -1,0 +1,28 @@
+# Local analysis toolchain and caches.
+.tools/
+node_modules/
+.godot/
+
+# Machine-specific raw analysis output.
+evidence/raw/
+
+# Local copy of the installed game and build output.
+runtime/
+src/sts2/bin/
+src/sts2/obj/
+tests/SerializerCompatibility/bin/
+tests/SerializerCompatibility/obj/
+tools/RestoreInitializationSemantics/bin/
+tools/RestoreInitializationSemantics/obj/
+
+# Independently written game deployment and build outputs.
+game/
+.verification/
+standalone/**/bin/
+standalone/**/obj/
+
+# Rejected copied-game and recovered-source approach, retained only as research.
+legacy/copied-runtime/
+legacy/recovered-source/
+legacy/**/bin/
+legacy/**/obj/

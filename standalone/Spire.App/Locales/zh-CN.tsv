@@ -1,0 +1,528 @@
+# English source / Simplified Chinese. Templates preserve numeric and name arguments.
+SETTINGS	设置
+Settings	设置
+LANGUAGE	语言
+Language changes apply immediately.	语言切换立即生效。
+Language saved. Your current expedition is unchanged.	语言设置已保存，当前远征进度不变。
+APPEARANCE & LANGUAGE	显示与语言
+BACK	返回
+SELECTED	已选择
+NEW EXPEDITION	开始远征
+CONTINUE	继续游戏
+EXPEDITION SEED	远征种子
+Expedition seed	远征种子
+RANDOM	随机
+HOW TO PLAY	游戏指南
+QUIT	退出游戏
+HELP	帮助
+MENU	菜单
+CLOSE	关闭
+PREVIOUS	上一页
+NEXT	下一页
+MAIN MENU	主菜单
+A STRATEGY OF SMALL DECISIONS	每一个抉择，都是策略
+A fire worth\ncarrying.	心怀火种，\n向塔而行。
+Build a deck. Read the enemy.\nChoose your path through three changing lands.	构筑卡组，洞察敌意。\n穿越三片异境，走出自己的登塔之路。
+Offline. Your choices, your ascent.	离线畅玩。你的抉择，你的征途。
+Saved: Act {0}  /  Floor {1}  /  {2} HP  /  {3} cards	存档：第 {0} 幕 / 第 {1} 层 / {2} 生命 / {3} 张牌
+ACT {0}  /  FLOOR {1}	第 {0} 幕 / 第 {1} 层
+DECK  {0}	卡组 {0}
+CHAPTER {0} / CHOOSE YOUR ROUTE	第 {0} 幕 / 选择路线
+The Glass Citadel	琉璃城塞
+The Ashen Crown	灰烬王冠
+The Rootbound Wilds	盘根荒野
+Only the next row is within reach. Combat, shelter, and opportunity wait ahead.	只能选择相邻的下一层。战斗、庇护与机遇正等待着你。
+THE WAY FORWARD	前路指引
+Combat	战斗
+Elite	精英
+Event	事件
+Shop	商店
+Rest	休息
+Boss	首领
+Choose this route	选择这条路线
+Already visited	已探索
+Reach the previous row first	先到达前一层
+Follow a connecting path to this room	沿相连的路径抵达此房间
+Your deck travels with you.	卡组伴你前行。
+A small improvement today can change the final battle. Rest, refine, and spend wisely.	此刻的微小成长，或许能扭转最终的战局。适时休息，精炼卡组，谨慎花费。
+Choose a glowing route node to begin.	选择发光的节点，开始前行。
+BOSS ENCOUNTER	首领战
+ELITE ENCOUNTER	精英战
+TURN {0}	回合 {0}
+THE WAYFARER	行旅者
+ENERGY	能量
+END TURN  [E]	结束回合 [E]
+DRAW	抽牌
+DISCARD	弃牌
+Draw pile	抽牌堆
+Discard pile	弃牌堆
+Inspect {0} pile	查看{0}堆
+CHOOSE AN ENEMY  /  ESC TO CANCEL	选择敌人 / ESC 取消
+CLICK A CARD TO PLAY  ·  1–9 SELECT  ·  E END TURN  ·  D DECK	点击出牌 · 1–9 选牌 · E 结束回合 · D 查看卡组
+Attack	攻击
+Skill	技能
+Power	能力
+Status	状态
+Basic	基础
+Common	普通
+Uncommon	罕见
+Rare	稀有
+Enemy	单体
+AllEnemies	全体
+All enemies	全体
+One enemy	单体
+Self	自身
+Strength	力量
+Dexterity	敏捷
+Weak	虚弱
+Vulnerable	易伤
+Poison	中毒
+Block	格挡
+Exhaust	消耗
+Frail	脆弱
+Innate	固有
+STR {0}	力量 {0}
+DEX {0}	敏捷 {0}
+WEAK {0}	虚弱 {0}
+VULN {0}	易伤 {0}
+POISON {0}	中毒 {0}
+Vulnerable: attack damage increased by 50%.	易伤：受到的攻击伤害增加 50%。
+Vulnerable: take 50% more attack damage. Lasts for the shown number of turns.	易伤：受到的攻击伤害增加 50%，持续所示回合数。
+Weak: deal 25% less attack damage. Lasts for the shown number of turns.	虚弱：造成的攻击伤害减少 25%，持续所示回合数。
+Strength: adds to each hit of attack damage.	力量：每次攻击命中的伤害增加相应数值。
+Dexterity: adds to Block gained from cards.	敏捷：通过卡牌获得的格挡增加相应数值。
+Block: absorbs damage before HP; normally clears at the start of your turn.	格挡：优先抵挡伤害，通常在你的回合开始时移除。
+Exhaust: removed from this combat after use, rather than discarded.	消耗：使用后移出本场战斗，而非进入弃牌堆。
+Energy: spent to play cards; refills at the start of your turn.	能量：出牌时花费，在回合开始时恢复。
+Poison: deals damage before the enemy acts, then decreases by one.	中毒：敌人行动前受到相应伤害，然后层数减少 1。
+SHARED COMBAT TERMS	通用战斗词条
+Combat terms	战斗词条
+CARD LIBRARY	卡牌图鉴
+LIBRARY	图鉴
+LIBRARIES	图鉴大全
+Cards	卡牌
+Enemies	敌人
+Potions	药水
+Relics	遗物
+Potion	药水
+Relic	遗物
+Normal	普通
+POTION COLLECTION	药水图鉴
+RELIC COLLECTION	遗物图鉴
+BASE MOVE CYCLE	基础行动循环
+ENCOUNTER GROUPS	遭遇组合
+Base values before buffs and debuffs.	基础数值，未计算增益与减益。
+Can summon: {0}	可召唤：{0}
+Target: one living enemy	目标：一个存活的敌人
+Target: yourself	目标：自身
+Use in or out of combat.	可在战斗内外使用。
+Use only in combat.	仅限战斗中使用。
+Relics apply automatically once acquired.	获得遗物后，其效果会自动生效。
+Reference only. Browsing does not change your expedition.	仅供查阅。浏览不会改变远征进度。
+Browse cards, enemies, potions and relics. Shortcut: L.	查看卡牌、敌人、药水和遗物。快捷键：L。
+{0} ENTRIES  /  PAGE {1} OF {2}	共 {0} 项 / 第 {1} 页，共 {2} 页
+All	全部
+BASE / UPGRADED	基础 / 升级
+CURRENT CARD	当前卡牌
+AFTER UPGRADE	升级后
+NO UPGRADE	无法升级
+Click to compare	点击对比
+Preview only. Browsing does not add cards to your deck.	仅供预览。浏览不会将卡牌加入你的卡组。
+UPGRADE PREVIEW	升级预览
+Compare first. Confirm to spend this campfire's upgrade choice.	先查看对比。确认后才会使用本次篝火升级机会。
+CHOOSE ANOTHER CARD	选择其他卡牌
+CONFIRM UPGRADE	确认升级
+Browse every card. Shortcut: L.	浏览所有卡牌。快捷键：L。
+Select a card to preview its upgrade before confirming.	先选择卡牌查看升级效果，再决定是否确认。
+THE GUARDIAN FALLS	守卫倒下了
+ENCOUNTER COMPLETE	战斗胜利
+A road beyond the ruins	废墟之外，仍有前路
+Spoils for the journey	旅途的战利品
+Take what you need. Every card changes the shape of your deck.	取你所需。每张新牌，都将改变卡组的走向。
+GOLD COLLECTED	金币已领取
+TAKE {0} GOLD	领取 {0} 金币
+RELIC COLLECTED	遗物已领取
+POTION COLLECTED	药水已领取
+TAKE {0}	领取{0}
+Add {0} to your deck	将{0}加入卡组
+SKIP CARD REWARD	跳过卡牌奖励
+READY FOR THE NEXT STEP	准备继续前行
+Your deck now holds {0} cards.	你的卡组现在有 {0} 张牌。
+ONWARD	继续前进
+RETURN TO THE MAP	返回地图
+THE ROADSIDE MERCHANT	路边商人
+Something for the ascent	为登塔添些助力
+Cards, curious relics, and a lighter deck. Gold spent here may save your life.	购置卡牌与奇妙遗物，或精简卡组。此刻花掉的金币，也许能救你一命。
+SOLD	已售出
+{0} GOLD	{0} 金币
+CARD REMOVAL USED	已使用删牌服务
+REMOVE A CARD  /  {0} GOLD	移除卡牌 / {0} 金币
+LEAVE THE SHOP	离开商店
+A QUIET MOMENT	片刻宁静
+The last light of the campfire	篝火的余光
+Lay down your pack. Mend your wounds, or return to the road stronger.	放下行囊。治愈伤口，或磨砺技艺，再度上路。
+Recover 30% of your maximum HP.\nA little warmth goes a long way.	恢复最大生命值的 30%。\n一点暖意，足以伴你走得更远。
+RECOVER	恢复生命
+REFINE	精进
+Permanently upgrade a card.\nSharpen the edge of your deck.	永久升级一张牌。\n让卡组更加锋利。
+UPGRADE A CARD	升级卡牌
+AN ENCOUNTER ON THE ROAD	旅途中的相遇
+The spire offers nothing without a choice.	高塔的馈赠，总伴随着抉择。
+THE ASCENT IS COMPLETE	登塔完成
+YOUR FIRE FADES	火种渐熄
+The summit is yours.	塔顶属于你。
+A story to carry forward.	带着故事，重新出发。
+You made a weapon of your choices. The road remembers.	你将抉择铸成利刃。前路会铭记你的足迹。
+Another route, another deck, another chance to reach the crown.	另一条路，另一套牌，再一次登顶的机会。
+ACT {0}	第 {0} 幕
+FLOOR {0}	第 {0} 层
+{0} WINS	{0} 场胜利
+{0} CARDS	{0} 张牌
+SEED {0}	种子 {0}
+A MOMENT OF STILLNESS	暂歇片刻
+Expedition paused	远征已暂停
+RETURN TO THE JOURNEY	返回旅程
+SAVE & MAIN MENU	保存并返回主菜单
+SAVE & QUIT	保存并退出
+Your run is also saved after every decision.	每次操作后也会自动保存进度。
+Choose a card to upgrade	选择要升级的卡牌
+Choose a card to remove	选择要移除的卡牌
+Your traveling deck	旅途中的卡组
+{0} CARDS  /  PAGE {1} OF {2}	共 {0} 张牌 / 第 {1} 页，共 {2} 页
+READ THE ENEMY. BUILD YOUR ANSWER.	洞察敌意，构筑应对。
+Choose a glowing route node. Different paths offer fights, shops, events, and rest.	选择发光的节点。不同路线通向战斗、商店、事件与休息处。
+Each combat turn starts with energy and a fresh hand. Cards cost the number in their corner.	每回合开始时恢复能量并抽牌。卡牌角落的数字表示能量消耗。
+Select a card. Single-enemy cards ask for a target; self and all-enemy cards resolve immediately.	选牌后，单体牌需要指定敌人，自身与全体牌直接生效。
+Read the intent above each enemy. Block absorbs damage, then clears at the next player turn.	注意敌人上方的意图。格挡抵挡伤害，并通常在你的下回合开始时清空。
+Press E to end your turn. Use D to inspect your deck. Escape cancels targeting or pauses.	按 E 结束回合，D 查看卡组，Esc 取消目标选择或暂停游戏。
+Spend gold, upgrade your best cards, and reach all three guardians. F11 toggles fullscreen.	合理花费金币，升级关键卡牌，挑战三位守卫。F11 切换全屏。
+The game saves after every decision. Continue restores your exact run and random state.	每次操作后自动保存。「继续游戏」恢复进度及随机状态。
+BACK TO THE JOURNEY	返回旅程
+USE ON YOURSELF	对自身使用
+TARGET {0}	目标：{0}
+KEEP FOR LATER	留待以后
+Begin a new expedition? Your current run will be replaced.	开始新的远征？这会覆盖当前的远征存档。
+New expedition	开始远征
+Enter a seed from 0 to 4294967295.	请输入 0 到 4294967295 之间的种子。
+You need more energy for that card.	能量不足，无法打出这张牌。
+Choose an enemy. Escape cancels.	请选择敌人。按 Esc 取消。
+Card selection cancelled.	已取消选牌。
+Save failed: {0}	保存失败：{0}
+Saving…	正在保存…
+RETRY SAVE	重试保存
+The latest checkpoint could not be saved. Your expedition remains open; retry saving before quitting.	最新进度保存失败。远征保持打开，请重试保存后再退出。
+Your save could not be opened: {0}. The file has been kept.	无法读取存档：{0}。原文件已保留。
+Could not save settings: {0}	无法保存设置：{0}
+Settings could not be loaded. Defaults are in use; your file was kept.	无法读取设置，已使用默认值。原文件已保留。
+The save does not contain a game.	存档未包含游戏数据。
+The save has an unsupported or invalid game state.	存档版本不受支持或状态无效。
+The save references unknown content.	存档引用了未知内容。
+The save is missing the current room.	存档缺少当前房间的数据。
+The saved combat is invalid.	存档中的战斗数据无效。
+Choose a highlighted connected room.	请选择高亮且相连的房间。
+Floor {0}: {1}.	第 {0} 层：{1}。
+Collected {0} Gold.	获得 {0} 金币。
+Added {0} to the deck.	已将{0}加入卡组。
+Skipped the card reward.	已跳过卡牌奖励。
+No Gold reward remains.	没有可领取的金币奖励。
+Choose one available reward card.	请选择一张可用的奖励卡牌。
+No card reward remains.	没有可领取的卡牌奖励。
+No relic reward remains.	没有可领取的遗物奖励。
+No potion reward remains.	没有可领取的药水奖励。
+Your three potion slots are full. Use a potion first or leave it.	三个药水栏位已满。请先使用药水，或放弃领取。
+Collected {0}.	已获得{0}。
+There are no rewards to continue from.	当前没有奖励可结算。
+Choose a card or skip the card reward first.	请先选择卡牌或跳过卡牌奖励。
+The final guardian falls. You have conquered the three acts!	最终守卫倒下了。你已征服三幕！
+Act {0} begins. Recovered 20% Max HP for the climb ahead.	第 {0} 幕开始。已恢复最大生命值的 20%，继续攀登吧。
+Choose your next room.	请选择下一个房间。
+Choose an item in this shop.	请选择商店中的商品。
+That item has been sold.	该商品已售出。
+Not enough Gold.	金币不足。
+All potion slots are full.	药水栏位已满。
+Purchase complete.	购买成功。
+Card removal is not available.	当前无法移除卡牌。
+Choose a card in your deck.	请选择卡组中的一张牌。
+Keep at least five cards in your deck.	卡组中必须保留至少五张牌。
+Removing a card costs {0} Gold.	移除卡牌需要 {0} 金币。
+Removed {0} from the deck.	已从卡组中移除{0}。
+You are not in a shop.	你当前不在商店。
+Left the merchant.	已离开商店。
+You can rest only at a campfire.	只有在篝火处才能休息。
+Rested and recovered {0} HP.	休息后恢复了 {0} 点生命。
+Choose a card to upgrade at this campfire.	请在篝火处选择一张牌进行升级。
+That card cannot be upgraded.	这张牌无法升级。
+Upgraded {0}.	已升级{0}。
+Choose an option from this event.	请选择一个事件选项。
+The shrine asks for 35 Gold.	神龛需要 35 金币。
+You have no basic Strike or Defend to exchange.	没有可交换的基础打击或防御牌。
+The collector asks for 60 Gold.	收藏家需要 60 金币。
+Your potion slots are full.	药水栏位已满。
+That potion is not available.	该药水当前不可用。
+Use this potion in combat.	这种药水只能在战斗中使用。
+Choose a living enemy for the Fire Flask.	请为火焰瓶选择一个存活的敌人。
+Unknown potion.	未知药水。
+Used {0}.	已使用{0}。
+Choose a card in your hand.	请选择手牌中的一张牌。
+That status card cannot be played.	这张状态牌无法打出。
+Whirlwind needs at least 1 Energy.	旋风斩至少需要 1 点能量。
+You need {0} Energy for {1}.	打出{1}需要 {0} 点能量。
+Choose a living enemy to target.	请选择一个存活的敌人。
+You are not in combat.	你当前不在战斗中。
+Turn {0}. Drew a new hand and restored Energy.	第 {0} 回合。已抽取新手牌并恢复能量。
+The Ember Shrine	余烬神龛
+A quiet flame burns inside a stone blade. It asks for an offering, not a prayer.	石刃中燃着一簇安静的火焰。它要的是献礼，而非祈祷。
+Temper a weapon	淬炼武器
+Pay 35 Gold. Upgrade two random cards.	支付 35 金币，随机升级两张牌。
+Warm your hands	温暖双手
+Heal 10 HP.	恢复 10 点生命。
+The Crimson Spring	绯红温泉
+Red water rises through a crack in the old tower. Its heat is strangely comforting.	赤红的泉水从古塔裂隙中涌出。那份温热，竟让人莫名安心。
+Drink deeply	畅饮泉水
+Lose 8 HP. Gain 10 Max HP.	失去 8 点生命，最大生命值增加 10。
+Wash your wounds	清洗伤口
+Heal 16 HP.	恢复 16 点生命。
+A Fallen Expedition	逝去的远征
+An abandoned pack hangs above the ravine. Coins glimmer beside a fraying rope.	被遗弃的背包悬在峡谷上方。磨损的绳索旁，金币微微闪光。
+Reach for the pack	伸手取包
+Gain 55 Gold. Lose 6 HP.	获得 55 金币，失去 6 点生命。
+Move on	继续前行
+Leave unharmed.	平安离开。
+The Wandering Library	流浪图书馆
+A bookkeeper made of paper offers you an unfinished combat manual.	纸张折成的管理员递来一本尚未写完的战斗手册。
+Exchange a basic technique	交换基础技艺
+Transform your first Strike or Defend into an Uncommon card.	将第一张打击或防御牌替换为一张罕见牌。
+Sell a field report	出售冒险笔记
+Gain 25 Gold.	获得 25 金币。
+The Brass Collector	黄铜收藏家
+A hooded collector reveals a relic beneath a velvet cloth. Everything has a price.	兜帽下的收藏家掀开绒布，露出一件遗物。万事皆有代价。
+Pay in coin	支付金币
+Pay 60 Gold. Obtain a random relic.	支付 60 金币，获得一件随机遗物。
+Pay in blood	以血换物
+Lose 12 HP. Obtain a random relic.	失去 12 点生命，获得一件随机遗物。
+Refuse	拒绝
+An Echo at the Forge	锻炉回响
+A hammer still moves in the empty forge. A bell sounds whenever the steel remembers a name.	空无一人的锻炉中，铁锤仍在起落。每当钢铁忆起一个名字，便有钟声响起。
+Keep the rhythm	跟随节奏
+Gain an upgraded Uncommon card. Lose 5 HP.	获得一张已升级的罕见牌，失去 5 点生命。
+Take the tools	拿走工具
+Gain a random potion, if a slot is free.	若有空栏位，获得一瓶随机药水。
+Mossjaw	苔颚兽
+Thorn Sprout	荆棘幼苗
+Cinder Crawler	烬爬虫
+Ash Brigand	灰烬匪徒
+Spore Lantern	孢子灯笼
+Glass Slime	琉璃史莱姆
+Hollow Acolyte	空壳侍僧
+Ruined Sentinel	遗迹哨卫
+Living Ember	活体余烬
+Veil Moth	帷幕飞蛾
+Iron Revenant	铁甲亡魂
+Dusk Lancer	暮色枪骑
+Gilded Leech	镀金水蛭
+Prism Watcher	棱镜守望者
+Stoneguard	岩石卫士
+THE IRON WARDEN	钢铁典狱长
+HEART OF THE GROVE	林地之心
+THE CLOCKWORK KING	发条君王
+Chomp	撕咬
+Bash & guard	撞击与防御
++2 Strength	力量 +2
++3 Strength	力量 +3
+Briar lash	荆棘鞭笞
+Overgrow	蔓生
+Twin mandibles	双颚
+Guard & sharpen	防守与磨刃
+Cutlass	弯刀
+Apply 2 Weak	施加 2 层虚弱
+Spore burst	孢子爆发
+Splat	黏液冲击
+Coalesce	凝聚
+Dark feather	暗羽
+Arc pulse	电弧脉冲
+Apply 2 Vulnerable	施加 2 层易伤
+Scorch	灼烧
+Flare up	燃起
+Wing blades	翼刃
+Vulnerable + Dazed	易伤与晕眩
+Grave strike	墓地重击
+Charged thrust	蓄力突刺
+Spear thrust	长枪突刺
+Brace & sharpen	架势与磨刃
+Golden bite	金牙啃噬
+Harden	硬化
+Split beam	分裂光束
+Stone hammer	石锤
+Granite stance	花岗岩架势
+Crushing blows	粉碎连击
+Greatsword	巨剑
+Iron bastion	钢铁堡垒
+Threefold judgment	三重审判
+Root lashes	根须鞭笞
+Summon Thorn Sprout	召唤荆棘幼苗
+Ancient bark	远古树皮
+Forest's wrath	森林之怒
+Clockwork barrage	发条弹幕
+Wind up: +3 Strength	上发条：力量 +3
+Royal execution	王者处决
+Gilded armor	镀金装甲
+Pendulum blades	钟摆刃
+{0}  +{1} block	{0} / 格挡 +{1}
+Burning Blood	燃烧之血
+After winning a combat, heal 6 HP.	战斗胜利后恢复 6 点生命。
+Anchor	船锚
+Start each combat with 10 Block.	每场战斗开始时获得 10 点格挡。
+Bag of Preparation	准备背包
+Draw 2 extra cards on the first turn.	首回合额外抽 2 张牌。
+Vajra	金刚杵
+Start each combat with 1 Strength.	每场战斗开始时获得 1 点力量。
+Smooth Stone	光滑石头
+Start each combat with 1 Dexterity.	每场战斗开始时获得 1 点敏捷。
+Lantern	灯笼
+Gain 1 extra Energy on the first turn.	首回合额外获得 1 点能量。
+Red Skull	红头骨
+Your attacks gain 3 Strength while at or below half HP.	生命不高于一半时，攻击额外享有 3 点力量。
+Happy Flower	开心小花
+Gain 1 extra Energy every third turn.	每三个回合额外获得 1 点能量。
+Ornamental Fan	精美折扇
+Every third Attack you play in a combat grants 4 Block.	每场战斗中，每打出三张攻击牌获得 4 点格挡。
+Bag of Marbles	弹珠袋
+All enemies start combat with 1 Vulnerable.	战斗开始时，所有敌人获得 1 层易伤。
+Meat on the Bone	带骨肉
+Heal 12 after combat if at or below half HP.	战斗结束时，若生命不高于一半，恢复 12 点生命。
+Old Coin	古钱币
+Gain 150 Gold when acquired.	获得时增加 150 金币。
+Blood Vial	血瓶
+Heal 2 HP at the start of each combat.	每场战斗开始时恢复 2 点生命。
+Strawberry	草莓
+Gain 7 Max HP and heal 7 when acquired.	获得时最大生命值增加 7，并恢复 7 点生命。
+Black Blood	黑暗之血
+Your after-combat healing becomes 12 HP.	战斗胜利后的恢复量变为 12 点生命。
+Cinder Core	余烬核心
+Gain 1 extra Energy each turn.	每回合额外获得 1 点能量。
+Frozen Egg	冻结之蛋
+New Power cards from rewards arrive upgraded.	奖励中获得的新能力牌自动升级。
+Golden Idol	金神像
+Combat Gold rewards are increased by 25%.	战斗金币奖励增加 25%。
+Healing Draught	治疗药剂
+Fire Flask	火焰瓶
+Strength Tonic	力量药剂
+Stone Skin	石肤药剂
+Liquid Ember	液态余烬
+Clarity	清明药剂
+Unknown Potion	未知药水
+Heal 15 HP.	恢复 15 点生命。
+Deal 20 damage to one enemy, ignoring Block.	对一个敌人造成 20 点伤害，无视格挡。
+Gain 2 Strength this combat.	本场战斗获得 2 点力量。
+Gain 12 Block.	获得 12 点格挡。
+Gain 2 Energy this turn.	本回合获得 2 点能量。
+Draw 3 cards.	抽 3 张牌。
+Metallicize	金属化
+Demon Form	恶魔形态
+Flame Barrier	火焰屏障
+Corruption	腐化
+Barricade	壁垒
+Combust	自燃
+Rupture	撕裂
+Rage	暴怒
+CHOOSE YOUR CHARACTER	选择角色
+VIEW CHARACTER CARDS	查看角色卡牌
+BEGIN EXPEDITION	开始征程
+STARTING RELIC	初始遗物
+Ironclad	铁甲战士
+Silent	静默猎手
+Regent	储君
+Necrobinder	亡灵契约师
+Defect	故障机器人
+Colorless	无色
+Ancient	远古
+Token	衍生
+Catalogue entry: requires multiplayer allies.	图鉴条目：需要多人队友，无法在单人征程使用。
+Strength, self-sacrifice and exhausting cards.	通过力量、消耗生命与消耗卡牌构筑战术。
+Poison, Shivs and active discard combinations.	利用中毒、小刀与主动弃牌组合制胜。
+Gather Stars and Forge a Sovereign Blade.	积攒星辰，铸造君王之剑。
+Summon Osty, harvest Souls and inflict Doom.	召唤奥斯蒂，收集灵魂，施加灾厄。
+Channel and evoke elemental Orbs with Focus.	生成与激发充能球，利用集中提升效果。
+Choice Discard	选择弃置的卡牌
+Choice Exhaust	选择消耗的卡牌
+Choice ReturnToHand	选择加入手牌的卡牌
+Choice PutOnTop	选择放回牌堆顶的卡牌
+Choice Retain	选择保留的卡牌
+Choice Upgrade	选择升级的卡牌
+Choice Duplicate	选择复制的卡牌
+Choice Transform	选择变化的卡牌
+Choice GiveSly	选择获得机巧的卡牌
+Choice Nightmare	选择下回合复制的卡牌
+Choice AutoPlay	选择自动打出的卡牌
+Choice GiveEthereal	选择获得虚无的卡牌
+Choice Transfigure	选择强化重放的卡牌
+Hand pile	手牌
+Exhaust pile	消耗堆
+Offered pile	可选卡牌
+CONFIRM SELECTION  [ENTER]	确认选择 [回车]
+Stars	星辰
+Doom	灾厄
+Sly	机巧
+Retain	保留
+Ethereal	虚无
+Focus	集中
+Forge	锻造
+Summon	召唤
+Intangible	无实体
+Orb slots	充能球槽位
+Lightning	闪电
+Frost	冰霜
+Dark	黑暗
+Plasma	等离子
+Glass	玻璃
+Front Orb evokes first. Orbs activate at the end of your turn; Plasma at the start.	最前方的充能球优先激发。充能球在回合结束触发，等离子在回合开始触发。
+Osty absorbs enemy attack damage after your Block. Summon restores and increases its HP.	格挡抵消伤害后，奥斯蒂承受敌人攻击的剩余伤害。召唤恢复其生命并提高生命上限。
+Stars: a second card resource. Unspent Stars persist between turns, but reset after combat.	星辰：第二种打牌资源。回合间保留，战斗结束后重置。
+Doom: at the end of the afflicted side's turn, dies if Doom is at least its remaining HP.	灾厄：受影响一方的回合结束时，若灾厄不低于剩余生命，该单位死亡。
+Sly: plays for free when actively discarded. The ordinary end-turn discard does not trigger it.	机巧：被主动弃置时免费打出。普通回合结束弃牌不会触发。
+Retain: stays in your hand when the turn ends.	保留：回合结束时留在手牌中。
+Ethereal: Exhausts if still in your hand when the turn ends.	虚无：回合结束时若仍在手牌中，则被消耗。
+Focus: changes Lightning, Frost, Dark and Glass Orb values. Does not affect Plasma.	集中：改变闪电、冰霜、黑暗及玻璃球数值。不影响等离子。
+Forge: increases Sovereign Blade damage. Creates a Blade if none is available outside Exhaust.	铸造：提高君王之剑的伤害。若消耗堆以外没有剑，则生成一张。
+Summon: increases Osty's maximum HP and restores that much HP, reviving it if needed.	召唤：提高奥斯蒂的生命上限，并恢复等量生命；必要时将其复活。
+Intangible: reduces each instance of damage and HP loss to at most 1.	无实体：每次受到的伤害及生命损失最多为1。
+You need {0} Stars for {1}.	打出{1}需要{0}星辰。
+This card requires multiplayer allies.	这张卡牌需要多人队友。
+Finish the current card choice first.	请先完成当前卡牌选择。
+Grand Finale requires an empty draw pile.	终幕要求抽牌堆为空。
+High Five requires a living Osty.	击掌要求奥斯蒂存活。
+Eternal cards cannot be removed.	永恒卡牌无法移除。
+READ FULL RULES	阅读完整规则
+FULL RULES	完整规则
+Right-click for full rules.	右键查看完整规则。
+SELECTED	已选择
+SELECT	选择
+Choose cards to discard	选择弃置的卡牌
+Choose cards to exhaust	选择消耗的卡牌
+Choose cards to add to your hand	选择加入手牌的卡牌
+Choose cards to put on top	选择放回牌堆顶的卡牌
+Choose cards to retain	选择保留的卡牌
+Choose cards to upgrade	选择升级的卡牌
+Choose cards to copy	选择复制的卡牌
+Choose cards to transform	选择变化的卡牌
+Choose cards to give Sly	选择获得机巧的卡牌
+Choose a card to copy next turn	选择下回合复制的卡牌
+Choose cards to play automatically	选择自动打出的卡牌
+Choose cards to give Ethereal	选择获得虚无的卡牌
+Choose a card to replay	选择重放的卡牌
+FREE CARD REMOVAL	免费移除卡牌
+SKIP REMOVAL	跳过移除
+Remaining card offers	剩余卡牌奖励
+The Forgotten Cache	遗忘之匣
+Two ancient techniques wait in the dust. Choose one to carry onward.	两种远古技艺静候于尘埃之中。选择其中一种，继续你的旅程。
+Replace Cracked Core with Infused Core.	将破损核心替换为充能核心。
+Remove a card or skip the removal reward first.	请先移除一张卡牌，或跳过移除奖励。
+Skipped the removal reward.	已跳过移除奖励。
+No removal reward remains.	没有剩余移除奖励。
+Instance bonus	本牌额外加成
+Random enemy	随机敌人
+Allies	队友
+MultiplayerOnly	仅多人模式
+Unplayable	无法打出
+Eternal	永恒
+PAUSE	暂停

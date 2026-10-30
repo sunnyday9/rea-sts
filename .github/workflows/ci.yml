@@ -1,0 +1,51 @@
+name: Independent game checks
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      version:
+        type: string
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      RELEASE_VERSION: ${{ inputs.version || '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+        with:
+          global-json-file: global.json
+      - name: Build, rules, bilingual UI, rendering and package isolation
+        shell: pwsh
+        run: ./scripts/ci.ps1
+      - name: Create and verify package
+        shell: pwsh
+        run: |
+          if ($env:RELEASE_VERSION) {
+            ./scripts/package-candidate.ps1 -PackageName "ReaSpire-$env:RELEASE_VERSION-windows-x64"
+          } else {
+            ./scripts/package-candidate.ps1
+          }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: windows-checks
+          path: |
+            .verification/ci/
+            evidence/standalone-independence.json
+          include-hidden-files: true
+          if-no-files-found: error
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: windows-candidate
+          path: .verification/packages/*.zip
+          include-hidden-files: true
+          if-no-files-found: error
