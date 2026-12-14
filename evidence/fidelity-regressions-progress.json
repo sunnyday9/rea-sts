@@ -1,0 +1,381 @@
+{
+  "Success": true,
+  "Tests": 54,
+  "Passed": 54,
+  "Results": [
+    {
+      "Name": "starter-state-and-content",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "strike-damage-energy-and-zone-transfer",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "defend-stacks-and-enemy-block-absorbs",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "player-block-absorbs-before-hp-and-turn-resets",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "vulnerable-last-turn-damage-matches-displayed-intent",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "bash-vulnerable-and-damage-rounding",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "failed-actions-do-not-spend-resources",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "area-attack-hits-every-living-enemy",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "x-cost-and-multi-hit-attacks-account-per-hit",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "offering-exhausts-and-draws-without-duplicating-deck",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "save-reload-preserves-next-random-draw",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "save-reload-preserves-random-attack-choices",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "same-seed-produces-identical-map-and-opening",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "map-rejects-skipped-and-nonadjacent-nodes",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "generated-routes-have-no-orphans-dead-ends-or-crossings",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "route-topology-and-room-types-vary-by-seed-and-act",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "stored-route-connections-control-selection-and-survive-reload",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "legacy-maps-retain-adjacency-and-next-act-gets-seeded-paths",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "rewards-are-once-only-and-persist-claimed-state",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "shop-buy-and-removal-are-affordable-and-once-only",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "rest-is-a-single-heal-or-upgrade-choice",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "starting-relic-heals-six-after-victory",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "potions-consume-once-and-reject-invalid-targets",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "three-bosses-progress-through-acts-to-victory",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "lethal-enemy-attack-ends-the-run",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "all-legacy-card-definitions-play-or-explicitly-reject-status-cards",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "bounded-real-campaign-policy-sweep",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "all-solo-card-variants-dispatch-and-resolve-choices",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "character-starters-and-combat-resources",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "stars-validate-both-resources-before-mutating",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "osty-intercepts-after-block-and-does-not-auto-attack",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "dualcast-repeats-the-front-orb-with-block-and-focus",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "negative-focus-glass-and-dark-preserve-per-orb-state",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "card-choice-checkpoints-resume-without-replaying-effects",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "nested-shuffle-choice-resumes-draw-and-original-selector",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "sly-batch-discards-draw-before-free-autoplay",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "ordinary-hand-flush-does-not-trigger-sly-or-discard-relics",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "burst-replays-skill-effects-without-duplicating-owned-card",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "accelerant-poison-damage-and-decrements-ignore-block",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "afterimage-reapplication-captures-pre-play-stack",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "regent-forge-blades-retains-exhaust-history-and-creates-a-fresh-blade",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "necrobinder-doom-summon-and-removal-reward",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "intangible-caps-card-hp-loss-and-pot-preserves-targeting",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "potion-kills-trigger-creature-death-card-cost-changes",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "all-character-campaigns-progress-with-checkpointed-decisions",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "burn-damage-uses-block-without-triggering-osty-interception",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "emotion-chip-honors-cables-and-resolves-after-the-hand-draw",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "rocket-punch-until-played-discounts-stack-with-combat-overrides",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "seance-transforms-into-base-souls-even-when-both-cards-are-upgraded",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "lethal-hailstorm-stops-before-natural-orb-effects",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "misery-copies-debuffs-and-compensates-temporary-strength",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "combat-generation-excludes-source-forbidden-cards-without-removing-rewards",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "sleight-of-flesh-is-blockable-and-counts-underlying-debuff-changes",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "legacy-checkpoint-omits-uninitialized-character-fields",
+      "Passed": true,
+      "Error": null
+    }
+  ],
+  "PolicySweep": {
+    "Runs": 12,
+    "Victories": 3,
+    "Defeats": 9,
+    "Results": [
+      {
+        "Seed": 1,
+        "Outcome": "Defeat",
+        "Act": 3,
+        "Floor": 18,
+        "BattlesWon": 7,
+        "Actions": 223
+      },
+      {
+        "Seed": 2,
+        "Outcome": "Defeat",
+        "Act": 3,
+        "Floor": 17,
+        "BattlesWon": 9,
+        "Actions": 232
+      },
+      {
+        "Seed": 3,
+        "Outcome": "Defeat",
+        "Act": 3,
+        "Floor": 19,
+        "BattlesWon": 11,
+        "Actions": 377
+      },
+      {
+        "Seed": 4,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 10,
+        "Actions": 293
+      },
+      {
+        "Seed": 5,
+        "Outcome": "Defeat",
+        "Act": 2,
+        "Floor": 16,
+        "BattlesWon": 6,
+        "Actions": 201
+      },
+      {
+        "Seed": 13,
+        "Outcome": "Defeat",
+        "Act": 3,
+        "Floor": 21,
+        "BattlesWon": 8,
+        "Actions": 244
+      },
+      {
+        "Seed": 42,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 14,
+        "Actions": 438
+      },
+      {
+        "Seed": 101,
+        "Outcome": "Defeat",
+        "Act": 2,
+        "Floor": 11,
+        "BattlesWon": 5,
+        "Actions": 153
+      },
+      {
+        "Seed": 777,
+        "Outcome": "Defeat",
+        "Act": 3,
+        "Floor": 17,
+        "BattlesWon": 9,
+        "Actions": 335
+      },
+      {
+        "Seed": 2026,
+        "Outcome": "Defeat",
+        "Act": 2,
+        "Floor": 12,
+        "BattlesWon": 6,
+        "Actions": 137
+      },
+      {
+        "Seed": 4242,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 10,
+        "Actions": 335
+      },
+      {
+        "Seed": 8675309,
+        "Outcome": "Defeat",
+        "Act": 1,
+        "Floor": 8,
+        "BattlesWon": 4,
+        "Actions": 209
+      }
+    ],
+    "Scope": "A deterministic simple policy, without HP/damage injections. Win rate is evidence about this policy rather than a complete balance verdict."
+  }
+}

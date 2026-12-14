@@ -1,0 +1,32 @@
+{
+  "Success": true,
+  "Checks": 5,
+  "Results": [
+    {
+      "Name": "full-card-catalog-and-upgrades",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "all-items-and-mechanics",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "dynamic-messages-and-composed-tooltips",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "enemy-intents-events-and-settings",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "language-setting-roundtrip-and-run-invariance",
+      "Passed": true,
+      "Error": null
+    }
+  ],
+  "Scope": "Localization content, dynamic composition and settings persistence; not native UI input."
+}

@@ -1,0 +1,1925 @@
+{
+  "Complete": false,
+  "Passed": 89,
+  "Failed": 0,
+  "Partial": 137,
+  "Source": "F:\\rea-sts\\.verification\\research-defect\\rule-vectors.json",
+  "Scope": "Each verified assertion is reported. Unhandled phases/expectations remain partial rather than silently passing.",
+  "Results": [
+    {
+      "Name": "adaptive_strike-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "playedOriginalCost"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "adaptive_strike-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "playedOriginalCost"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "all_for_one-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "returnedToHand",
+        "leftInDiscard"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "all_for_one-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "returnedToHand",
+        "leftInDiscard"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "ball_lightning-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "orbCount"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "ball_lightning-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "orbCount"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "barrage-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "attackHits"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "barrage-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "attackHits"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "beam_cell-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "enemyPowers"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "beam_cell-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "enemyPowers"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "biased_cognition-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "biased_cognition-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "boost_away-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "boost_away-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "boot_sequence-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "boot_sequence-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "buffer-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "buffer-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bulk_up-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "bulk_up-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "capacitor-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "capacitor-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "chaos-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 2,
+      "Uncovered": [
+        "orbCount",
+        "allowedOrbKinds",
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "chaos-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 2,
+      "Uncovered": [
+        "orbCount",
+        "allowedOrbKinds",
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "charge_battery-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "charge_battery-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "chill-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "chill-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "claw-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "allClawsCombatDamageBonus",
+        "otherUnupgradedClawDamage",
+        "playedClawNextDamage",
+        "permanentDeckDamageBonus"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "claw-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "allClawsCombatDamageBonus",
+        "otherUnupgradedClawDamage",
+        "playedClawNextDamage",
+        "permanentDeckDamageBonus"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "cold_snap-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "cold_snap-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "compact-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "transformedIds",
+        "unchangedHandIds"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "compact-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "transformedIds",
+        "unchangedHandIds"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "compile_driver-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "compile_driver-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "consuming_shadow-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "consuming_shadow-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "coolant-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "coolant-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "coolheaded-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "coolheaded-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "creative_ai-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "creative_ai-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "darkness-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "darkness-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "defect_defend-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defect_defend-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defragment-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defragment-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "double_energy-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "energy"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "double_energy-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "energy"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "dualcast-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "dualcast-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "echo_form-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "extraPlaysNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "echo_form-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 2,
+      "Uncovered": [
+        "extraPlaysNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "feral-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "feral-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fight_through-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fight_through-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "flak_cannon-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "newlyExhaustedIds",
+        "attackHits",
+        "exhaustCount",
+        "existingExhaustPreserved"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "flak_cannon-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "newlyExhaustedIds",
+        "attackHits",
+        "exhaustCount",
+        "existingExhaustPreserved"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "focused_strike-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "focused_strike-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "ftl-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "ftl-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fusion-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "naturalPassiveTriggersNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "fusion-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "naturalPassiveTriggersNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "genetic_algorithm-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "cardState",
+        "deckVersionState"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "genetic_algorithm-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "cardState",
+        "deckVersionState"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "glacier-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "glacier-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "glasswork-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "glasswork-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "go_for_the_eyes-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "enemyPowers"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "go_for_the_eyes-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "enemyPowers"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "gunk_up-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "attackHits"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "gunk_up-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "attackHits"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "hailstorm-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hailstorm-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "helix_drill-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "attackHits"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "helix_drill-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "attackHits"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "hologram-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "choice",
+        "returnedToHand",
+        "leftInDiscard"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "hologram-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "choice",
+        "returnedToHand",
+        "leftInDiscard"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "hotfix-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hotfix-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hyperbeam-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hyperbeam-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "ice_lance-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "ice_lance-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "iteration-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "iteration-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "leap-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "leap-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "lightning_rod-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "lightning_rod-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 5,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "loop-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 2,
+      "Uncovered": [
+        "naturalPassiveTriggersNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "loop-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 2,
+      "Uncovered": [
+        "naturalPassiveTriggersNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "machine_learning-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "machine_learning-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "meteor_strike-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "naturalPassiveTriggersNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "meteor_strike-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "naturalPassiveTriggersNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "modded-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "cardCostForCombat"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "modded-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "cardCostForCombat"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "momentum_strike-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "cardCostForCombat"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "momentum_strike-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "cardCostForCombat"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "multi_cast-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "multi_cast-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "null-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "enemyPowers",
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "null-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "enemyPowers",
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "overclock-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "overclock-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "quadcast-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "quadcast-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "rainbow-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "rainbow-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "reboot-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "handCount",
+        "drawPileCount",
+        "shuffled",
+        "playedCardIncludedInShuffle"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "reboot-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "handCount",
+        "drawPileCount",
+        "shuffled",
+        "playedCardIncludedInShuffle"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "refract-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "attackHits",
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "refract-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "attackHits",
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "rocket_punch-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "rocket_punch-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "scavenge-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "choice",
+        "newlyExhaustedIds"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "scavenge-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "choice",
+        "newlyExhaustedIds"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "scrape-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "keptDrawnIds",
+        "discardedDrawnIds",
+        "handCount"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "scrape-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "keptDrawnIds",
+        "discardedDrawnIds",
+        "handCount"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "shadow_shield-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "shadow_shield-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "shatter-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "shatter-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "signal_boost-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "extraPlaysNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "signal_boost-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "extraPlaysNow"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "skim-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "skim-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "smokestack-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "smokestack-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "spinner-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "spinner-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "orbCharges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "storm-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "storm-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defect_strike-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defect_strike-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "subroutine-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "subroutine-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sunder-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "targetKilled"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sunder-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "targetKilled"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "supercritical-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "supercritical-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sweeping_beam-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sweeping_beam-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "synchronize-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "synchronize-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "synthesis-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "synthesis-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "tempest-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "tempest-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "evokes"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "tesla_coil-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "directPassiveTriggers"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "tesla_coil-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "directPassiveTriggers"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "thunder-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "thunder-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "trash_to_treasure-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "trash_to_treasure-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "turbo-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "turbo-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "uproar-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "attackHits",
+        "autoplayIds",
+        "autoplayEnergySpent"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "uproar-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "attackHits",
+        "autoplayIds",
+        "autoplayEnergySpent"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "voltaic-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 4,
+      "Uncovered": [
+        "ownLightningChannelsAfter"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "voltaic-upgraded",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "ownLightningChannelsAfter"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "white_noise-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "white_noise-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "zap-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "zap-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fuel-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fuel-upgraded",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "dazed-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "handUnchanged",
+        "drawUnchanged",
+        "discardUnchanged",
+        "exhaustUnchanged"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "wound-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 5,
+      "Uncovered": [
+        "handUnchanged",
+        "drawUnchanged",
+        "discardUnchanged",
+        "exhaustUnchanged"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "slimed-base",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "burn-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 5,
+      "Uncovered": [
+        "playerHpDelta",
+        "handUnchanged",
+        "drawUnchanged",
+        "discardUnchanged",
+        "exhaustUnchanged"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "void-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "handUnchanged",
+        "drawUnchanged",
+        "discardUnchanged",
+        "exhaustUnchanged"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-lightning-directorbpassive",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-lightning-evokefrontorb",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: EvokeFrontOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-frost-directorbpassive",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-frost-evokefrontorb",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: EvokeFrontOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-dark-directorbpassive",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-dark-evokefrontorb",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: EvokeFrontOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-plasma-directorbpassive",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-plasma-evokefrontorb",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: EvokeFrontOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-glass-directorbpassive",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-glass-evokefrontorb",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: EvokeFrontOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "natural-end-passives-queue-order",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: NaturalEndTurnOrbPassives"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "natural-start-only-plasma",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: NaturalStartTurnOrbPassives"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "overflow-evokes-oldest-before-channel",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: ChannelOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "defect-zero-slots-does-not-recover-slot",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: ChannelOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "non-orb-character-first-channel-gets-slot",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: ChannelOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "remove-slots-drops-back-without-evoking",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: RemoveOrbSlots"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "orb-slot-cap-ten",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: AddOrbSlots"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "glass-zero-modified-passive-does-not-decay",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "glass-focus-still-damages-at-zero-base",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "dark-negative-focus-does-not-reduce-stored-charge",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "dark-evoke-selects-lowest-current-hp",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: EvokeFrontOrb"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "lightning-unpowered-ignores-strength-weak-vulnerable",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "cables-natural-front-passive-extra",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: NaturalEndTurnOrbPassives"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "cables-direct-passive-not-doubled",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DirectOrbPassive"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "loop-direct-passives-ignore-cables-count",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: AfterPlayerTurnStartHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "emotion-chip-enables-passive-count-hooks",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: AfterPlayerTurnStartHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "temporary-focus-expires-after-end-orb-passives",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: OwnerEndThroughAfterSideTurnEnd"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "hyperbeam-focus-loss-restores-after-end-passive",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: OwnerEndThroughAfterSideTurnEnd"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "consuming-shadow-evokes-newly-charged-last-orb",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: OwnerEndThroughAfterSideTurnEnd"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "hailstorm-once-before-natural-orbs",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: OwnerEndThroughAfterSideTurnEnd"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "hailstorm-not-multiplied-by-frost-count",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: BeforeSideTurnEndHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "coolant-counts-distinct-types",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: AfterSideTurnStartHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "echo-and-signal-extra-plays-pay-once",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Isolated phase vector needs a phase adapter."
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "storm-captures-pre-play-stack",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: PlayCardSequence"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "subroutine-captures-pre-play-stack",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: PlayCardSequence"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "feral-only-first-zero-energy-attack-returns",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: PlayCardSequence"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "feral-applied-midturn-counts-earlier-attacks",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: PlayCardSequence"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "genetic-algorithm-stored-block-and-deck-persistence",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: SaveReloadThenPlayCard"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "claw-upgrade-downgrade-preserves-combat-bonus",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: UpgradeThenDowngradeCard"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "modded-increased-cost-persists-to-next-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Isolated phase vector needs a phase adapter."
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "tempest-upgraded-zero-x-still-channels-one",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Isolated phase vector needs a phase adapter."
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "multicast-base-zero-x-does-not-remove-front",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Isolated phase vector needs a phase adapter."
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "dualcast-evokes-same-dark-twice",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Isolated phase vector needs a phase adapter."
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "void-on-draw-loses-energy",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: DrawCards"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "burn-end-in-hand-damage-uses-block",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: EndInHandEffectsOnly"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "ethereal-statuses-exhaust-from-hand",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: FlushHandAtTurnEndOnly"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "metronome-seventh-channel-once-not-every-seven",
+      "Outcome": "partial",
+      "VerifiedAssertions": 0,
+      "Uncovered": [
+        "Action needs a dedicated vector adapter: ChannelOrbSequence"
+      ],
+      "Errors": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "Success": true,
+  "EvidenceType": "native-windows-computer-use",
+  "Date": "2026-10-30T00:48:12.8474536+08:00",
+  "ApplicationSha256": "A0623315CDDB6835A91CFE07E5891395ECFF2F191A7FC51B150CFE66EAEBEB69",
+  "CoreSha256": "4E54D05EA4BD5E06BC764117C9881BCF07C4C7323972085C617E38993CCEE7E3",
+  "Distribution": "F:\\rea-sts\\.verification\\isolated-game-20261030-004214-353",
+  "InitialCharacterSelectionDistribution": "F:\\rea-sts\\.verification\\isolated-game-20261030-003650-437",
+  "InitialCharacterSelectionAppSha256": "EC194ACA6BD8EF8E8042B9A2F40A66C7982BACA800182987277AF39E4DD55287",
+  "InitialCandidateDifference": "The final application adds the missing Chinese Pause label and standardizes the Chinese Forge term; the tested core is identical.",
+  "Checks": [
+    "Initial candidate: selected Silent, inspected starting profile, entered a connected first encounter, and played Defend then Survivor through native input.",
+    "Initial candidate: Escape paused the pending Survivor choice; Save & Quit flushed it with 70 HP, 1 Energy and 13 Block.",
+    "Final candidate: Continued the same own test checkpoint; the pending Survivor choice reopened.",
+    "Final candidate: number 1 selected a card, Enter confirmed, and the journal cleared with 70 HP, 1 Energy, 13 Block, four remaining cards and three discarded cards. Prior effects were not applied twice.",
+    "Final candidate: selected Strike with key 2, clicked Mossjaw, and reduced its HP from 46 to 40 while spending the last Energy.",
+    "Final candidate: key E advanced to turn two, refilled Energy to 3 and retained 70 HP after 13 Block absorbed a 12-damage intent.",
+    "Final candidate: right-click opened the full Chinese Neutralize rules with highlighted Weak, Escape returned to combat.",
+    "Final candidate: key L opened the catalogue, the Defect filter displayed 94 entries, and closing it preserved combat.",
+    "Final candidate: Save & Quit closed the window and retained the turn-two checkpoint."
+  ],
+  "FullEncounterCompleted": false,
+  "FullCampaignCompleted": false,
+  "AllCharactersPlayedNatively": false,
+  "Scope": "Targeted native acceptance of selection, pending decision save/resume, input, rules, library filtering and one turn transition. Other character resources and all card variants have separate renderer/automated evidence; this is not full gameplay or fidelity acceptance.",
+  "PlayerSavePreservation": "evidence/character-expansion-player-preservation.json"
+}

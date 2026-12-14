@@ -1,0 +1,13 @@
+{
+  "Backup": "F:\\rea-sts\\.verification\\continuation-userdata-20261030-205318",
+  "Files": [
+    {
+      "Path": "run.json",
+      "Before": "bd0d85c10c853d3c50869e0585a142c1953c46a6bf4566a7b31e1871b6fb5dde"
+    },
+    {
+      "Path": "settings.json",
+      "Before": "57e51e0c552cc13b435243dcbb0a5ce7df2b11236212b75cbb284cb717617efb"
+    }
+  ]
+}

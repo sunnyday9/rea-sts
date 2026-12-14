@@ -1,0 +1,22 @@
+using System;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+[CompilerGenerated]
+internal sealed class _003CPrivateImplementationDetails_003E
+{
+	internal static ReadOnlySpan<TElement> InlineArrayAsReadOnlySpan<TBuffer, TElement>(in TBuffer buffer, int length)
+	{
+		return MemoryMarshal.CreateReadOnlySpan(ref Unsafe.As<TBuffer, TElement>(ref Unsafe.AsRef(in buffer)), length);
+	}
+
+	internal static ref TElement InlineArrayElementRef<TBuffer, TElement>(ref TBuffer buffer, int index)
+	{
+		return ref Unsafe.Add(ref Unsafe.As<TBuffer, TElement>(ref buffer), index);
+	}
+
+	internal static void ThrowSwitchExpressionException(object unmatchedValue)
+	{
+		throw new SwitchExpressionException(unmatchedValue);
+	}
+}

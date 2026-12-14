@@ -1,0 +1,147 @@
+{
+  "Date": "2026-10-29",
+  "Baseline": {
+    "AppSha256": "4C74C74EA93078CB9416CFCD8F3EE8D818C2DDCD772CAF411CE25B4DAB86FE88",
+    "FrameBudgetMs": 33,
+    "Offscreen": true,
+    "DesktopInputTested": false,
+    "Render": [
+      {
+        "Scene": "menu",
+        "Language": "en",
+        "Frames": 80,
+        "MedianMs": 13.6169,
+        "P95Ms": 16.6423,
+        "MaxMs": 18.4981,
+        "ManagedBytesPerFrame": 9802
+      },
+      {
+        "Scene": "combat",
+        "Language": "en",
+        "Frames": 80,
+        "MedianMs": 13.8819,
+        "P95Ms": 16.4737,
+        "MaxMs": 17.3523,
+        "ManagedBytesPerFrame": 92706
+      },
+      {
+        "Scene": "glossary",
+        "Language": "en",
+        "Frames": 80,
+        "MedianMs": 24.5511,
+        "P95Ms": 28.5917,
+        "MaxMs": 30.5213,
+        "ManagedBytesPerFrame": 212576
+      },
+      {
+        "Scene": "menu",
+        "Language": "zh-CN",
+        "Frames": 80,
+        "MedianMs": 14.1722,
+        "P95Ms": 16.5926,
+        "MaxMs": 16.9518,
+        "ManagedBytesPerFrame": 9888
+      },
+      {
+        "Scene": "combat",
+        "Language": "zh-CN",
+        "Frames": 80,
+        "MedianMs": 14.7692,
+        "P95Ms": 18.2998,
+        "MaxMs": 21.767,
+        "ManagedBytesPerFrame": 149309
+      },
+      {
+        "Scene": "glossary",
+        "Language": "zh-CN",
+        "Frames": 80,
+        "MedianMs": 28.4059,
+        "P95Ms": 31.4295,
+        "MaxMs": 34.0527,
+        "ManagedBytesPerFrame": 295856
+      }
+    ],
+    "Save": {
+      "Writes": 60,
+      "MedianMs": 3.0657,
+      "P95Ms": 16.8417,
+      "MaxMs": 44.434,
+      "Bytes": 5458,
+      "Path": "F:/rea-sts/.verification\\architecture-save-probe-78476dc6079e4976aaa675d6af78c9fb\\probe.json"
+    },
+    "Limit": "Warmed 1280x800 application-owned memory rendering; excludes window composition and real input latency. Managed allocations exclude native GDI allocations. Save sample is a fresh combat, not a mature expedition."
+  },
+  "After": {
+    "Success": true,
+    "AppSha256": "C1C07C258713388AD26A9BF71BC30376F4D871A7C3C96CAD87C937FC5DE695A6",
+    "CoreSha256": "58259AE706997EE2CB446767F0939AB87357883346A9123E0BC95DF4F1D01B88",
+    "FrameBudgetMs": 33,
+    "Offscreen": true,
+    "DesktopInputTested": false,
+    "Render": [
+      {
+        "Scene": "menu",
+        "Language": "en",
+        "Frames": 80,
+        "MedianMs": 13.7092,
+        "P95Ms": 16.7554,
+        "MaxMs": 35.6643,
+        "ManagedBytesPerFrame": 7407
+      },
+      {
+        "Scene": "combat",
+        "Language": "en",
+        "Frames": 80,
+        "MedianMs": 13.717,
+        "P95Ms": 17.7652,
+        "MaxMs": 19.0864,
+        "ManagedBytesPerFrame": 26234
+      },
+      {
+        "Scene": "glossary",
+        "Language": "en",
+        "Frames": 80,
+        "MedianMs": 25.0298,
+        "P95Ms": 30.252,
+        "MaxMs": 36.7766,
+        "ManagedBytesPerFrame": 10520
+      },
+      {
+        "Scene": "menu",
+        "Language": "zh-CN",
+        "Frames": 80,
+        "MedianMs": 15.3481,
+        "P95Ms": 18.4555,
+        "MaxMs": 25.8748,
+        "ManagedBytesPerFrame": 7392
+      },
+      {
+        "Scene": "combat",
+        "Language": "zh-CN",
+        "Frames": 80,
+        "MedianMs": 15.217,
+        "P95Ms": 17.3822,
+        "MaxMs": 20.1398,
+        "ManagedBytesPerFrame": 26066
+      },
+      {
+        "Scene": "glossary",
+        "Language": "zh-CN",
+        "Frames": 80,
+        "MedianMs": 25.5418,
+        "P95Ms": 30.0593,
+        "MaxMs": 33.3774,
+        "ManagedBytesPerFrame": 10520
+      }
+    ],
+    "CheckpointRequest": {
+      "Requests": 80,
+      "MedianMs": 0.0523,
+      "P95Ms": 0.1666,
+      "MaxMs": 0.6369,
+      "FlushCompleted": true
+    },
+    "Limit": "Warmed 1280x800 application-owned memory rendering, not desktop composition or end-to-end player input latency. Managed allocations exclude native GDI allocations. Request timings capture immutable snapshots and enqueue writes; Flush separately waits for the filesystem."
+  },
+  "Interpretation": "Large managed-allocation reduction; frame timings vary and do not establish sustained FPS gains. Foreground enqueue excludes disk completion; Save & Quit flush verified separately."
+}

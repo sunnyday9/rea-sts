@@ -1,0 +1,18 @@
+{
+  "Date": "2026-10-30T21:06:45.3425371+08:00",
+  "Method": "Native Windows Computer Use via @oai/sky",
+  "AppSha256": "83c5a6b304f1dc1d4a8c9142feade23573d5d598fd30a3fc902cb4f0d6f98514",
+  "CoreSha256": "abcceaa530c1bfbcd65248244bd8dc3ae7475eceec7cd5a7c86cbd49c6ee7650",
+  "CandidateZip": "F:/rea-sts/.verification/packages/ReaSpire-candidate-8a295814.zip",
+  "TestCheckpointOrigin": "The real native-play checkpoint from continuation-native-encounter.json, copied only between isolated extracted test directories",
+  "TestCheckpointSha256": "f1725e1660330b611b0b1d3c84eb3fedb38ec15eaa33965f18763e1ae059f6dd",
+  "Observed": [
+    "Launched the current extracted package",
+    "Chinese main menu showed saved Act 1 floor 1 with 58 HP and 11 cards",
+    "Clicked Continue; map showed 58/66 HP, 124 Gold, deck 11 and potion"
+  ],
+  "FullNativeCampaignValidated": false,
+  "FullEncounterOnThisExactPackage": false,
+  "PreviousNativeEncounter": "evidence/continuation-native-encounter.json",
+  "Scope": "Current-package launch and checkpoint compatibility after a starter-relic wording-only update; the five-turn encounter belongs to the preceding immutable package."
+}

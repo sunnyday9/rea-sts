@@ -1,0 +1,33 @@
+{
+  "Success": true,
+  "Date": "2026-10-29",
+  "EvidenceType": "native-Windows-Computer-Use-session",
+  "Executable": "F:\\rea-sts\\.verification\\isolated-game-20261029-130338-157\\ReaSpire.exe",
+  "AppSha256": "53A995D794C236E64158083716D671A2FC42B329226FF9204C6F2617595A6BB2",
+  "CoreSha256": "83E6B13467188CE98734DA4A53F0F988FD0C14184946F248E25794D12D2BFCC8",
+  "Seed": 12764593,
+  "NewExpedition": true,
+  "Encounter": "Mossjaw",
+  "CardSelectionAndTargeting": true,
+  "EndTurn": true,
+  "Victory": true,
+  "VictoryHealing": 6,
+  "GoldReward": 21,
+  "CardReward": "Shrug It Off",
+  "SaveAndQuit": true,
+  "ProcessRelaunched": true,
+  "ContinueVerified": true,
+  "Resumed": {
+    "Screen": "Map",
+    "Act": 1,
+    "Floor": 1,
+    "Hp": 68,
+    "Gold": 120,
+    "DeckCount": 11
+  },
+  "SaveFile": "F:\\rea-sts\\.verification\\isolated-game-20261029-130338-157\\userdata\\run.json",
+  "SaveSha256": "A19BA7530B11D5D0DA563D4DFC07088BDDD72EC09820F4588A7FFFF0A4D9833E",
+  "MainDeploymentSaveFresh": true,
+  "Scope": "One encounter, reward selection, return to map, save-and-quit and fresh-process resume. Not full-campaign human gameplay or all-screen acceptance.",
+  "Record": "Observed native-window actions in this Codex tool trace; no desktop screenshot files persisted."
+}

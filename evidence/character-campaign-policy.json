@@ -1,0 +1,98 @@
+[
+  {
+    "Character": "silent",
+    "Seed": 1,
+    "Outcome": "Defeat",
+    "Act": 2,
+    "Floor": 16,
+    "Decisions": 225
+  },
+  {
+    "Character": "silent",
+    "Seed": 42,
+    "Outcome": "Defeat",
+    "Act": 2,
+    "Floor": 12,
+    "Decisions": 253
+  },
+  {
+    "Character": "silent",
+    "Seed": 4242,
+    "Outcome": "Defeat",
+    "Act": 1,
+    "Floor": 8,
+    "Decisions": 203
+  },
+  {
+    "Character": "regent",
+    "Seed": 1,
+    "Outcome": "Defeat",
+    "Act": 1,
+    "Floor": 8,
+    "Decisions": 102
+  },
+  {
+    "Character": "regent",
+    "Seed": 42,
+    "Outcome": "Defeat",
+    "Act": 1,
+    "Floor": 6,
+    "Decisions": 107
+  },
+  {
+    "Character": "regent",
+    "Seed": 4242,
+    "Outcome": "Defeat",
+    "Act": 3,
+    "Floor": 19,
+    "Decisions": 227
+  },
+  {
+    "Character": "necrobinder",
+    "Seed": 1,
+    "Outcome": "Defeat",
+    "Act": 1,
+    "Floor": 6,
+    "Decisions": 92
+  },
+  {
+    "Character": "necrobinder",
+    "Seed": 42,
+    "Outcome": "Defeat",
+    "Act": 1,
+    "Floor": 6,
+    "Decisions": 109
+  },
+  {
+    "Character": "necrobinder",
+    "Seed": 4242,
+    "Outcome": "Defeat",
+    "Act": 1,
+    "Floor": 5,
+    "Decisions": 73
+  },
+  {
+    "Character": "defect",
+    "Seed": 1,
+    "Outcome": "Defeat",
+    "Act": 2,
+    "Floor": 11,
+    "Decisions": 102
+  },
+  {
+    "Character": "defect",
+    "Seed": 42,
+    "Outcome": "Defeat",
+    "Act": 1,
+    "Floor": 4,
+    "Decisions": 61
+  },
+  {
+    "Character": "defect",
+    "Seed": 4242,
+    "Outcome": "Defeat",
+    "Act": 1,
+    "Floor": 4,
+    "Decisions": 72
+  }
+]

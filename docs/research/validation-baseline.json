@@ -1,0 +1,10 @@
+{
+  "Scope": "Minimum verified behavior coverage; partial scenarios remain open work, not accepted fidelity.",
+  "Suites": {
+    "silent": { "Scenarios": 211, "MinimumComplete": 112, "MaximumPartial": 99 },
+    "defect": { "Scenarios": 226, "MinimumComplete": 136, "MaximumPartial": 90 },
+    "regent": { "Scenarios": 189, "MinimumComplete": 159, "MaximumPartial": 30 },
+    "necrobinder": { "Scenarios": 218, "MinimumComplete": 96, "MaximumPartial": 122 },
+    "colorless": { "Scenarios": 118, "MinimumComplete": 93, "MaximumPartial": 25 }
+  }
+}

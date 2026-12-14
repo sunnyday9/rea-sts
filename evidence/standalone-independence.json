@@ -1,0 +1,54 @@
+{
+  "Success": true,
+  "Distribution": "F:\\rea-sts\\.verification\\packages\\ReaSpire-candidate-8a295814-extracted\\ReaSpire-candidate-8a295814\\game",
+  "PublishedFiles": 270,
+  "ForbiddenOriginalComponents": 0,
+  "ManagedReferences": [
+    {
+      "File": "ReaSpire.dll",
+      "References": [
+        "System.Runtime",
+        "System.Drawing.Primitives",
+        "System.Drawing.Common",
+        "System.Collections",
+        "Spire.Core",
+        "System.Text.RegularExpressions",
+        "System.Windows.Forms",
+        "System.Linq",
+        "System.Windows.Forms.Primitives",
+        "System.Runtime.InteropServices",
+        "System.Threading",
+        "System.ComponentModel.Primitives",
+        "System.Text.Json",
+        "System.Security.Cryptography",
+        "System.ComponentModel"
+      ],
+      "Unexpected": []
+    },
+    {
+      "File": "Spire.Core.dll",
+      "References": [
+        "System.Runtime",
+        "System.Linq",
+        "System.Collections",
+        "System.Text.Json",
+        "System.Threading"
+      ],
+      "Unexpected": []
+    }
+  ],
+  "IsolatedDistribution": "F:\\rea-sts\\.verification\\isolated-game-20261030-210404-429",
+  "InvalidExternalDotnetRoot": "F:\\rea-sts\\.verification\\absent-dotnet-20261030-210404-429",
+  "SelfCheck": {
+    "Success": true,
+    "Seed": 4242,
+    "DeckCount": 10,
+    "AppBaseDirectory": "F:\\rea-sts\\.verification\\isolated-game-20261030-210404-429\\",
+    "RuntimeDirectory": "F:\\rea-sts\\.verification\\isolated-game-20261030-210404-429\\",
+    "RuntimeCoreLocation": "F:\\rea-sts\\.verification\\isolated-game-20261030-210404-429\\System.Private.CoreLib.dll",
+    "GameCoreLocation": "F:\\rea-sts\\.verification\\isolated-game-20261030-210404-429\\Spire.Core.dll",
+    "StartingHp": 80,
+    "StartingGold": 99
+  },
+  "Scope": "Static dependency inspection plus fresh-process self-check using only copied distribution and Windows system facilities."
+}

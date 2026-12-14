@@ -1,0 +1,87 @@
+{
+  "Date": "2026-10-30T21:40:55.0377604+08:00",
+  "Version": "v0.1.0",
+  "Status": "published",
+  "Repository": "https://github.com/sunnyday9/rea-sts",
+  "Commit": "b886e894d8b69778b7b3b8a3f34c223da3695540",
+  "TagObject": "3130889a6902cf3eca3ec36c4021ec4f5bf14faf",
+  "ReleaseUrl": "https://github.com/sunnyday9/rea-sts/releases/tag/v0.1.0",
+  "RegularRelease": true,
+  "MainCi": "https://github.com/sunnyday9/rea-sts/actions/runs/41063417806",
+  "ReleaseCi": "https://github.com/sunnyday9/rea-sts/actions/runs/41064238147",
+  "MainCiPassed": true,
+  "ReleaseCiPassed": true,
+  "TrackedSourceFiles": 107,
+  "OriginalFilesPublished": false,
+  "ExistingRemoteHistoryPreserved": true,
+  "LicenseContentPreserved": true,
+  "PlayerDataPublished": false,
+  "RootPlayerDataUnchanged": true,
+  "RootRuntimeModified": false,
+  "LocalPublishedAssets": "F:/rea-sts/.verification/published-v0.1.0",
+  "Assets": [
+    {
+      "name": "PLAYER_GUIDE.md",
+      "size": 2032,
+      "digest": "sha256:028c9f805234687ef6d55886f42a783d81f6e6a4a9e6eb2a1340565117a48a7c",
+      "browser_download_url": "https://github.com/sunnyday9/rea-sts/releases/download/v0.1.0/PLAYER_GUIDE.md"
+    },
+    {
+      "name": "ReaSpire-v0.1.0-windows-x64.zip",
+      "size": 50695452,
+      "digest": "sha256:b584fc08f132964d7f5045d5087669b503012f6c8e2911b443eb2e38a0430c08",
+      "browser_download_url": "https://github.com/sunnyday9/rea-sts/releases/download/v0.1.0/ReaSpire-v0.1.0-windows-x64.zip"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 265,
+      "digest": "sha256:b545f80ba47b6accdcbdd35dcb1209024b7603f5547a8a176d969f174ad962a0",
+      "browser_download_url": "https://github.com/sunnyday9/rea-sts/releases/download/v0.1.0/SHA256SUMS.txt"
+    },
+    {
+      "name": "validation.json",
+      "size": 1307,
+      "digest": "sha256:65cf7a06e779b27470524f8d0afaf1b78e4aca050373c192f9dec5706ded2d3d",
+      "browser_download_url": "https://github.com/sunnyday9/rea-sts/releases/download/v0.1.0/validation.json"
+    }
+  ],
+  "DownloadedAssetDigestsVerified": true,
+  "ReleaseChecksumFileVerified": true,
+  "PackageSha256": "b584fc08f132964d7f5045d5087669b503012f6c8e2911b443eb2e38a0430c08",
+  "CoreChecks": 73,
+  "UiChecks": 28,
+  "RendererFixtures": 176,
+  "VectorCoverage": {
+    "regent": {
+      "Complete": 159,
+      "Failed": 0,
+      "Partial": 30
+    },
+    "silent": {
+      "Complete": 112,
+      "Failed": 0,
+      "Partial": 99
+    },
+    "necrobinder": {
+      "Complete": 96,
+      "Failed": 0,
+      "Partial": 122
+    },
+    "colorless": {
+      "Complete": 93,
+      "Failed": 0,
+      "Partial": 25
+    },
+    "defect": {
+      "Complete": 136,
+      "Failed": 0,
+      "Partial": 90
+    }
+  },
+  "FullFidelityValidated": false,
+  "BalanceTestingRequired": false,
+  "FullCampaignTestingRequired": false,
+  "DownloadedExecutableRunLocally": false,
+  "LocalLaunchCheck": "Automatic approval review rejected the combined download-and-run command with blocked by policy. The safer download/checksum verification completed; no downloaded executable was launched locally. Hosted startup and isolation checks passed.",
+  "FinalReleaseApproved": true
+}

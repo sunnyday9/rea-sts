@@ -1,0 +1,886 @@
+{
+  "Complete": false,
+  "Passed": 93,
+  "Failed": 0,
+  "Partial": 25,
+  "Source": "F:\\rea-sts\\docs\\research\\character-vectors\\colorless.json",
+  "Scope": "Each verified assertion is reported. Unhandled phases/expectations remain partial rather than silently passing.",
+  "Results": [
+    {
+      "Name": "colorless_alchemize-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_alchemize-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_anointed-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 12,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_anointed-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 13,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_automation-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_automation-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_beat_down-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_beat_down-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_bolas-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_bolas-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_calamity-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_calamity-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_catastrophe-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_catastrophe-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_dark_shackles-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_dark_shackles-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_discovery-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_discovery-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_dramatic_entrance-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_dramatic_entrance-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_entropy-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_entropy-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_equilibrium-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_equilibrium-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_eternal_armor-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_eternal_armor-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_fasten-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_fasten-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_finesse-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_finesse-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_fisticuffs-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_fisticuffs-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_flash_of_steel-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_flash_of_steel-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_gold_axe-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_gold_axe-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_hand_of_greed-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_hand_of_greed-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_hidden_gem-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_hidden_gem-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_impatience-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_impatience-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_jack_of_all_trades-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_jack_of_all_trades-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_jackpot-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_jackpot-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_master_of_strategy-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_master_of_strategy-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_mayhem-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_mayhem-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_mind_blast-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_mind_blast-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_nostalgia-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_nostalgia-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_omnislice-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_omnislice-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_panache-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_panache-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_panic_button-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_panic_button-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_prep_time-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_prep_time-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_production-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_production-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_prolong-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_prolong-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_prowess-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_prowess-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_purity-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 12,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_purity-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 12,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_rend-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_rend-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_restlessness-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_restlessness-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_rolling_boulder-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_rolling_boulder-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_salvo-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_salvo-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_scrawl-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_scrawl-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_secret_technique-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 11,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_secret_technique-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_secret_weapon-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 11,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_secret_weapon-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_seeker_strike-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 10,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_seeker_strike-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 10,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_shockwave-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_shockwave-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_splash-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_splash-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_stratagem-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_stratagem-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_the_bomb-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_the_bomb-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_the_gambit-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_the_gambit-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_thinking_ahead-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_thinking_ahead-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_thrumming_hatchet-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_thrumming_hatchet-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_ultimate_defend-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_ultimate_defend-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_ultimate_strike-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_ultimate_strike-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_volley-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless_volley-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-fasten-base-defend-tag-extra-block",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-fasten-upgraded-defend-tag-extra-block",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-calamity-only-subsequent-attack-generates",
+      "Outcome": "partial",
+      "VerifiedAssertions": 3,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-automation-tenth-draw-energy",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-panache-excludes-own-application",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-panic-button-blocks-following-card-block",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-panic-button-does-not-block-unpowered-child-block",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-gold-axe-counts-finished-other-cards",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-gold-axe-two-finished-cards",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-fisticuffs-counts-blocked-damage",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-restlessness-nonempty-hand-does-nothing",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "colorless-impatience-with-attack-does-not-draw",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    }
+  ]
+}

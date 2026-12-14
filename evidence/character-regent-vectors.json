@@ -1,0 +1,1393 @@
+{
+  "Complete": false,
+  "Passed": 159,
+  "Failed": 0,
+  "Partial": 30,
+  "Source": "F:\\rea-sts\\docs\\research\\character-vectors\\regent.json",
+  "Scope": "Each verified assertion is reported. Unhandled phases/expectations remain partial rather than silently passing.",
+  "Results": [
+    {
+      "Name": "alignment-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "alignment-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "arsenal-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "arsenal-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "astral_pulse-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "astral_pulse-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "beat_into_shape-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "beat_into_shape-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "begone-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "begone-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "big_bang-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "big_bang-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "black_hole-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "black_hole-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bombardment-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "bombardment-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "bulwark-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bulwark-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bundle_of_joy-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "bundle_of_joy-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "celestial_might-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "celestial_might-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "charge-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "charge-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "child_of_the_stars-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "child_of_the_stars-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "cloak_of_stars-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "cloak_of_stars-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "collision_course-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "collision_course-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "comet-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "comet-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "conqueror-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "conqueror-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "convergence-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "convergence-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "cosmic_indifference-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "cosmic_indifference-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "crash_landing-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "crash_landing-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "crescent_spear-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "crescent_spear-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "crush_under-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "crush_under-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "decisions_decisions-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "decisions_decisions-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "regent_defend-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "regent_defend-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "devastate-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "devastate-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "dying_star-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "dying_star-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "falling_star-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "falling_star-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "foregone_conclusion-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "foregone_conclusion-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "furnace-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "furnace-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "gamma_blast-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "gamma_blast-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "gather_light-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "gather_light-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "genesis-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "genesis-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "glimmer-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "glimmer-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "glitterstream-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "glitterstream-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "glow-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "glow-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "guards-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "guards-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "guiding_star-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "guiding_star-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "heavenly_drill-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "heavenly_drill-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hegemony-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hegemony-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "heirloom_hammer-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "heirloom_hammer-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hidden_cache-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hidden_cache-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "i_am_invincible-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "i_am_invincible-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "kingly_kick-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "kingly_kick-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "kingly_punch-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "kingly_punch-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "knockout_blow-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "knockout_blow-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "know_thy_place-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "know_thy_place-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "lunar_blast-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "lunar_blast-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "make_it_so-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "make_it_so-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "manifest_authority-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "manifest_authority-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "meteor_shower-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "meteor_shower-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "monarchs_gaze-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "monarchs_gaze-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "monologue-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "monologue-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "neutron_aegis-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "neutron_aegis-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "orbit-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "orbit-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "pale_blue_dot-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "pale_blue_dot-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "parry-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "parry-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "particle_wall-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "particle_wall-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "patter-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "patter-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "photon_cut-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "photon_cut-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "pillar_of_creation-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "pillar_of_creation-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "prophesize-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "prophesize-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "quasar-base-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "quasar-upgraded-source-immediate-play",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedBehavior"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "radiate-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "radiate-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "refine_blade-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "refine_blade-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "reflect-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "reflect-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "resonance-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "resonance-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "royal_gamble-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "royal_gamble-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "royalties-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "royalties-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "seeking_edge-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "seeking_edge-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "seven_stars-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "seven_stars-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "shining_strike-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "shining_strike-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "solar_strike-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "solar_strike-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "spectrum_shift-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "spectrum_shift-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "spoils_of_battle-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "spoils_of_battle-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "stardust-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "stardust-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "regent_strike-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "regent_strike-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "summon_forth-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "summon_forth-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "supermassive-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "supermassive-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sword_sage-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sword_sage-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "terraforming-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "terraforming-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "the_sealed_throne-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "the_sealed_throne-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "the_smith-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "the_smith-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "tyranny-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "tyranny-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "venerate-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "venerate-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "void_form-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "void_form-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "wrought_in_war-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "wrought_in_war-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sovereign_blade-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sovereign_blade-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "minion_strike-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "minion_strike-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "minion_sacrifice-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "minion_sacrifice-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "minion_dive_bomb-base-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "minion_dive_bomb-upgraded-source-immediate-play",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "black-hole-positive-stars-after-application",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "child-of-stars-unpowered-block-per-star",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "arsenal-generated-card-grants-strength-after-attack",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "pillar-generated-card-unpowered-block",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "parry-sovereign-blade-attack-then-block",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sword-sage-plays-a-second-blade-attack",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "monarch-gaze-strength-loss-per-hit",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "orbit-counts-spending-after-application",
+      "Outcome": "passed",
+      "VerifiedAssertions": 2,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "monologue-only-subsequent-cards-grant-strength",
+      "Outcome": "passed",
+      "VerifiedAssertions": 3,
+      "Uncovered": [],
+      "Errors": []
+    }
+  ]
+}

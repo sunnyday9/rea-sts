@@ -1,0 +1,117 @@
+{
+  "Success": true,
+  "Checks": 22,
+  "Results": [
+    {
+      "Name": "map-route-native-input-and-highlights",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "distinct-random-seed-preparation",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "full-card-catalog-and-upgrades",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "all-items-and-mechanics",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "dynamic-messages-and-composed-tooltips",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "enemy-intents-events-and-settings",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "language-setting-roundtrip-and-run-invariance",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "bilingual-layout-reuse-and-invalidation",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "card-preview-native-input-adapter",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "reference-library-native-input-adapter",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "enemy-library-act-and-tier-completeness",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "enemy-previews-match-base-health-and-move-period",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "item-libraries-complete-and-read-only",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "card-library-all-pages-filters-and-no-run-mutation",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "camp-preview-is-read-only-and-confirms-once",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "printed-upgrade-costs-ignore-combat-modifiers",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "interaction-target-feedback-and-cancellation",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "queued-input-uses-current-painted-frame",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "potion-choices-match-rules",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "checkpoint-capture-is-immutable-and-compatible",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "checkpoint-overlap-latest-state-and-flush",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "checkpoint-failure-preserves-save-and-retries",
+      "Passed": true,
+      "Error": null
+    }
+  ],
+  "Scope": "Localization, prepared layouts, input transitions and real-filesystem checkpoint ordering/failure/retry; not native UI input."
+}

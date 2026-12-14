@@ -1,0 +1,1786 @@
+{
+  "Complete": false,
+  "Passed": 96,
+  "Failed": 0,
+  "Partial": 122,
+  "Source": "F:\\rea-sts\\docs\\research\\character-vectors\\necrobinder.json",
+  "Scope": "Each verified assertion is reported. Unhandled phases/expectations remain partial rather than silently passing.",
+  "Results": [
+    {
+      "Name": "afterlife-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "afterlife-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "banshees_cry-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "banshees_cry-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "blight_strike-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "blight_strike-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bodyguard-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bodyguard-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bone_shards-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bone_shards-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "borrowed_time-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "borrowed_time-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "bury-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bury-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "calcify-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "calcify-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "call_of_the_void-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "call_of_the_void-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "capture_spirit-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "capture_spirit-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "cleanse-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "cleanse-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "countdown-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "countdown-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "danse_macabre-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "danse_macabre-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "death_march-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "death_march-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "deathbringer-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "deathbringer-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "deaths_door-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "deaths_door-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "debilitate-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "debilitate-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "necrobinder_defend-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "necrobinder_defend-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defile-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defile-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defy-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "defy-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "delay-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "delay-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "demesne-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "demesne-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "devour_life-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "devour_life-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "dirge-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 10,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "dirge-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 10,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "drain_power-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "upgradedDiscardCount",
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "drain_power-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "upgradedDiscardCount",
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "dredge-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 10,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "dredge-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 11,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "eidolon-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "eidolon-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "end_of_days-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "end_of_days-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "enfeebling_touch-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "enfeebling_touch-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "eradicate-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "eradicate-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fear-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fear-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fetch-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "fetch-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "flatten-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "flatten-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "forbidden_grimoire-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "forbidden_grimoire-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "friendship-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "friendship-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "grave_warden-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "grave_warden-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "graveblast-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "graveblast-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "hang-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "hang-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "haunt-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "haunt-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "high_five-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "high_five-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "invoke-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "invoke-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "lethality-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "lethality-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "melancholy-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "melancholy-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "misery-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "misery-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "necro_mastery-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "necro_mastery-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "negative_pulse-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "negative_pulse-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "neurosurge-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "neurosurge-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "no_escape-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "no_escape-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "oblivion-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "oblivion-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "pagestorm-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "pagestorm-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "parse-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "parse-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "poke-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "poke-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "protector-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "protector-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "pull_aggro-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "pull_aggro-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "pull_from_below-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "pull_from_below-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "putrefy-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "putrefy-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 9,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "rattle-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "rattle-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "reanimate-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "reanimate-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "reap-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "reap-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "reaper_form-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "reaper_form-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "reave-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "reave-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "right_hand_hand-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "right_hand_hand-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sacrifice-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sacrifice-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "scourge-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "scourge-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sculpting_strike-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "keywordsByHandId",
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sculpting_strike-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "keywordsByHandId",
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "seance-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "seance-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sentry_mode-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sentry_mode-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "severance-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "severance-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "shared_fate-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "shared_fate-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "shroud-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "shroud-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sic_em-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sic_em-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sleight_of_flesh-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sleight_of_flesh-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "snap-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "keywordsByHandId",
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "snap-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "keywordsByHandId",
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "soul_storm-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "soul_storm-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sow-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sow-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "spirit_of_ash-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "spirit_of_ash-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "spur-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "spur-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "squeeze-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "squeeze-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "necrobinder_strike-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "necrobinder_strike-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "the_scythe-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "the_scythe-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "times_up-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "times_up-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "transfigure-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "cardCombatChanges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "transfigure-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "cardCombatChanges"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "undeath-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "undeath-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "unleash-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "unleash-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "veilpiercer-base-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "veilpiercer-upgraded-source-rule",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "wisp-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "wisp-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "soul-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "soul-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sweeping_gaze-base-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sweeping_gaze-upgraded-source-rule",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fetch-base-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "poke-base-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "protector-base-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "rattle-base-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "right_hand_hand-base-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sweeping_gaze-base-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "unleash-base-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bone_shards-base-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "squeeze-base-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "flatten-base-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "high-five-missing-osty-reject-false",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sic-em-missing-osty-still-marks-false",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "bodyguard-revives-with-fresh-max-false",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "afterlife-revives-with-fresh-max-false",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "reanimate-revives-with-fresh-max-false",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "blight-strike-includes-blocked-damage-false",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "blight-strike-overkill-recording-false",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "capture-spirit-ignores-block-false",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "no-escape-complete-tens-only-false",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "end-of-days-immediate-execution-false",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "times-up-uses-existing-doom-false",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "fetch-upgraded-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "poke-upgraded-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "protector-upgraded-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "rattle-upgraded-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "right_hand_hand-upgraded-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "sweeping_gaze-upgraded-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "unleash-upgraded-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "bone_shards-upgraded-missing-osty",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "squeeze-upgraded-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "flatten-upgraded-missing-osty",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "high-five-missing-osty-reject-true",
+      "Outcome": "passed",
+      "VerifiedAssertions": 4,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "sic-em-missing-osty-still-marks-true",
+      "Outcome": "partial",
+      "VerifiedAssertions": 7,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "bodyguard-revives-with-fresh-max-true",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "afterlife-revives-with-fresh-max-true",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "reanimate-revives-with-fresh-max-true",
+      "Outcome": "passed",
+      "VerifiedAssertions": 9,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "blight-strike-includes-blocked-damage-true",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "blight-strike-overkill-recording-true",
+      "Outcome": "partial",
+      "VerifiedAssertions": 6,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "capture-spirit-ignores-block-true",
+      "Outcome": "partial",
+      "VerifiedAssertions": 8,
+      "Uncovered": [
+        "unverifiedHooks"
+      ],
+      "Errors": []
+    },
+    {
+      "Name": "no-escape-complete-tens-only-true",
+      "Outcome": "passed",
+      "VerifiedAssertions": 7,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "end-of-days-immediate-execution-true",
+      "Outcome": "passed",
+      "VerifiedAssertions": 6,
+      "Uncovered": [],
+      "Errors": []
+    },
+    {
+      "Name": "times-up-uses-existing-doom-true",
+      "Outcome": "passed",
+      "VerifiedAssertions": 8,
+      "Uncovered": [],
+      "Errors": []
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+[
+  {
+    "Path": ".gitignore",
+    "Sha256": "acd5bf5b3ce5e7f9baba196912128c94604b36304baf1dddd8843083b06460ae"
+  },
+  {
+    "Path": "AGENTS.md",
+    "Sha256": "667b8db7695e91cc1d460b3a666d45388907294e36e83c4e3ad7d806c0148108"
+  },
+  {
+    "Path": "CONTEXT.md",
+    "Sha256": "a48e28e1f435baf0b8749bdee5df6280876553781f327830874f9e97913ecb85"
+  },
+  {
+    "Path": "global.json",
+    "Sha256": "03eee5d96180680bb66f2342f1ecb7af76c24d508abf1b97a99fcfbb871cb0a4"
+  },
+  {
+    "Path": "LICENSE",
+    "Sha256": "9493081e9e7c517ab2148faa2c4293c8fb052c89a8dfc15e2fa7320982b6a619"
+  },
+  {
+    "Path": "Play.cmd",
+    "Sha256": "3c5e5c22f8af8c3fa17b5b04c0b181b433137ccc78c6ad54ffc5a632a03de670"
+  },
+  {
+    "Path": "README.md",
+    "Sha256": "95db64943739e4620c293b694e607d7d183a3ad5cac24de3bb6e0dd88749af23"
+  },
+  {
+    "Path": ".github\\workflows\\ci.yml",
+    "Sha256": "ccadc7a8cb9140951e6d3d01ac06571e1daf0e49ce7f8e2ecf44ba5cf5f8ca39"
+  },
+  {
+    "Path": "docs\\character-expansion.md",
+    "Sha256": "93eb958e603f84498d7aa5a5a5d5b1a9adaadfe71863669011d4371f240e09b8"
+  },
+  {
+    "Path": "docs\\fidelity-remediation.md",
+    "Sha256": "1fd7cd763c3a4595693edefdbea4dcdd044b44ec046d3d244b69b1fadf88b146"
+  },
+  {
+    "Path": "docs\\release-readiness.json",
+    "Sha256": "c8d6b010e4ccc1aecaaea1520f5163572bfddef835e4b6188ae7c21c758d42a1"
+  },
+  {
+    "Path": "docs\\standalone-mechanics-evidence.md",
+    "Sha256": "239e5f5e6ed2c3ee4db4d0cf8ff9656f8395bea4c56165763fdb7b4c7732f8b6"
+  },
+  {
+    "Path": "docs\\adr\\0001-responsive-checkpoints.md",
+    "Sha256": "247d1b585626d8d1fd5cba46d6acac6c3905fc16d7340714f22088755e950a2e"
+  },
+  {
+    "Path": "docs\\agents\\domain.md",
+    "Sha256": "a6ecbde5c1d3b023f8e6d53db55d3d3e28adbf3274a3ed59ffea67cac0e93211"
+  },
+  {
+    "Path": "docs\\agents\\issue-tracker.md",
+    "Sha256": "6fbaf79238e9e91780484c71fe4fdaecc01693604abc937c1f081f8512460eb3"
+  },
+  {
+    "Path": "docs\\agents\\triage-labels.md",
+    "Sha256": "f742af2bd8998b367e02abb732045d70bea6e3128497f81bb84a63e4083889e7"
+  },
+  {
+    "Path": "docs\\release\\PLAYER_GUIDE.md",
+    "Sha256": "3bfb8bbc3c54ce4d27498d8a1cacff50abd776510fde7691d9335bc290c36d7e"
+  },
+  {
+    "Path": "docs\\release\\RELEASE_PROCESS.md",
+    "Sha256": "c78b1f03b6ca2fa63f1337a0c9dd7bbb4bb167f5c8a49b449bb5c452f82d105d"
+  },
+  {
+    "Path": "docs\\release\\SOURCE_README.md",
+    "Sha256": "95db64943739e4620c293b694e607d7d183a3ad5cac24de3bb6e0dd88749af23"
+  },
+  {
+    "Path": "docs\\research\\card-keyword-audit.md",
+    "Sha256": "b8b92eaf8ef75c3c0217cb881700482a0e8d9b1613f691a2eb7e1a206ee09050"
+  },
+  {
+    "Path": "docs\\research\\character-content-inventory.json",
+    "Sha256": "62198c3a66c30a07c10fcafe413336f9e0b62537a65cfb2b033217708714424b"
+  },
+  {
+    "Path": "docs\\research\\defect-phase-validation.md",
+    "Sha256": "2d64cea3db26b43947a3744af039d6ee653305b008265002aa4c191fcf617825"
+  },
+  {
+    "Path": "docs\\research\\misery-behavior-validation.md",
+    "Sha256": "51b4e3654269d7c8d03d75c85e4a564c8f6bd51ceabae7cfea6a4d2ad5573221"
+  },
+  {
+    "Path": "docs\\research\\shared-debuff-validation.md",
+    "Sha256": "081c3215b3807686a5708e406fc085a1cb30e11c060c4fecfc59e725ca451004"
+  },
+  {
+    "Path": "docs\\research\\validation-baseline.json",
+    "Sha256": "6b4bbc8fb8005274f11a66a7b0426389ede01b4bf7ec02a1cec566459712bae7"
+  },
+  {
+    "Path": "docs\\research\\character-specs\\colorless.json",
+    "Sha256": "856d7e694f803641e4df3487d9d3af6bf46d352c056bd7f192ca044a41a1c605"
+  },
+  {
+    "Path": "docs\\research\\character-specs\\defect.json",
+    "Sha256": "7c45df9e546444241e24e255572408549ff6a16eef1dff3edccec20702fdd8ae"
+  },
+  {
+    "Path": "docs\\research\\character-specs\\regent-necrobinder.json",
+    "Sha256": "2d4c2a0e288e6d732bce91c877a84ee15e8973c1df06bfcd351ff587ea178b0b"
+  },
+  {
+    "Path": "docs\\research\\character-specs\\silent.json",
+    "Sha256": "4fdf9febfb2935b03ff3fd80d2c6eef96914da641fdf55a19cdf8fe4d7b5418f"
+  },
+  {
+    "Path": "docs\\research\\character-vectors\\colorless.json",
+    "Sha256": "5fe4e415956410a2ecd02f4c093331e103fd5e6dd6e461de2f310a2895462d86"
+  },
+  {
+    "Path": "docs\\research\\character-vectors\\defect.json",
+    "Sha256": "8b6fbba64dc98ad0e185c1240c82d9aae39c4ec2d24667a223c96e6a12fe6ed8"
+  },
+  {
+    "Path": "docs\\research\\character-vectors\\necrobinder.json",
+    "Sha256": "c8f05f5593fd1bfa6353426fdaf620493a9164fa45587635f1d5fabb12fc6b9c"
+  },
+  {
+    "Path": "docs\\research\\character-vectors\\regent.json",
+    "Sha256": "f6845c2e0aca59d4e45eac697f708147bae751ed628d28341e88f1db8a4a68e2"
+  },
+  {
+    "Path": "docs\\research\\character-vectors\\silent.json",
+    "Sha256": "a6021594a3215c3c2fc9f394cbe269c881810991ef66ec81d21aa92f7782a355"
+  },
+  {
+    "Path": "scripts\\build-independent.ps1",
+    "Sha256": "318954c87b2bb7a11777729b8488dc27ce33a9cab0e9ccc85c383d098774a2cc"
+  },
+  {
+    "Path": "scripts\\build.ps1",
+    "Sha256": "6d229b2b8119b1896fa7e726e32539a77104d93df22e91a10d85552985ca6eb8"
+  },
+  {
+    "Path": "scripts\\check-character-content.ps1",
+    "Sha256": "308831cafeb0f3236cb64909b4b3b6803f03efd97501d667547a24af7b3d124e"
+  },
+  {
+    "Path": "scripts\\check-independence.ps1",
+    "Sha256": "b974369e7bf8e8390fcb334cdc435714809e6fac9e84a1bf33f1749e9dad9666"
+  },
+  {
+    "Path": "scripts\\ci.ps1",
+    "Sha256": "55f428f3522df0ef327f31bdd6f8615f84c4ccae031bf15453d062bf2438c010"
+  },
+  {
+    "Path": "scripts\\export-public-source.ps1",
+    "Sha256": "74e44840664ee8245c5e23585d1f8a16f1e2d9a1a0582b192c96fed5562b3824"
+  },
+  {
+    "Path": "scripts\\package-candidate.ps1",
+    "Sha256": "d8bb41b3dbdc656ba1e38be5dd0eb34be05506705cff0afe8bb10b5daf1b502d"
+  },
+  {
+    "Path": "scripts\\run-independent.ps1",
+    "Sha256": "43fff8495837e02716aa9d4bc19f9be13190694f1236228201901fbf835a9ec9"
+  },
+  {
+    "Path": "scripts\\run.ps1",
+    "Sha256": "5c4be91cfa435c37b3eab1eb19673c3c1853dd109f28afcf1e7413aebb77dcba"
+  },
+  {
+    "Path": "standalone\\Directory.Build.props",
+    "Sha256": "2df9b0c05a21b39966eeb8c37ebb42e864eb621ecce2e67ddbe5552f114c551f"
+  },
+  {
+    "Path": "standalone\\NuGet.Config",
+    "Sha256": "aec93b5637ab6d62470979a008990a4a336a287ab83a3f2541849ae735674055"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Art.Characters.cs",
+    "Sha256": "f5647480c3f3c3e309f391d50c67469842836e2919816d78da631961e872e566"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Art.cs",
+    "Sha256": "e706a96fd9f72b3b337b51d92a77e2bd0d9b2f16662702ff9fee27517a0fc3b8"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Art.Expansion.cs",
+    "Sha256": "6755bb9f5246e2d9c9e9a211a87eeae8b1b8035fd82b4db8a3b635b2bb89acd7"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Art.Identity.cs",
+    "Sha256": "5f2eac1ba35f8a6ac9facc50ca7186fa6cd82974f976109388f5aa1f7a2a0f9b"
+  },
+  {
+    "Path": "standalone\\Spire.App\\BilingualText.cs",
+    "Sha256": "9da0f88567a3f1909d661f2b7966b9b76a5c84c5b61af7841c3c797628643454"
+  },
+  {
+    "Path": "standalone\\Spire.App\\CardLibrary.cs",
+    "Sha256": "908aa4aa8342c8c2dc40fe409a6bc76fee5b9fc44ee092670e57df07050f8c57"
+  },
+  {
+    "Path": "standalone\\Spire.App\\CombatTerms.cs",
+    "Sha256": "ed708f82a7a639d4d3fe187eb4095c965ad98805d2290984ef143c004d9a4534"
+  },
+  {
+    "Path": "standalone\\Spire.App\\ExpeditionCheckpoints.cs",
+    "Sha256": "227ed8352def53fa96fc79757922ab0221b6a87077112517011e87fa4e41044f"
+  },
+  {
+    "Path": "standalone\\Spire.App\\GameForm.CardPreviews.cs",
+    "Sha256": "7cae92aaae3e78093bd1b38ce5b3d8b79e1425cd98308e314133c439831ba7d2"
+  },
+  {
+    "Path": "standalone\\Spire.App\\GameForm.Characters.cs",
+    "Sha256": "070ad9c3e4b518546c0001b260c16ad677cce30a5fd10af5944110fdfba2d9ff"
+  },
+  {
+    "Path": "standalone\\Spire.App\\GameForm.Checkpoints.cs",
+    "Sha256": "515c35e2938052929ef32f5837c0673cb4822bd9d6b4cad8164a140c6c193cf0"
+  },
+  {
+    "Path": "standalone\\Spire.App\\GameForm.cs",
+    "Sha256": "25f5e168d01e70d6610854ac0c1b325deab2f140eb37cb6a44022c3e51d2b93c"
+  },
+  {
+    "Path": "standalone\\Spire.App\\GameForm.Presentation.cs",
+    "Sha256": "e914d0cfc542ed39d6478f70e5e6014cefad233f685e0a1850f9e66d75c02d74"
+  },
+  {
+    "Path": "standalone\\Spire.App\\GameForm.Previews.cs",
+    "Sha256": "772cd335fc41d5ea09dd38db7b6a443a61f59d0877199a935f0a19a2fc1f5dba"
+  },
+  {
+    "Path": "standalone\\Spire.App\\GameForm.ReferenceLibraries.cs",
+    "Sha256": "158ef1e8e283a2cd082f2b4c3161b0d6fa7ac8da591f3b453e780cc52b795dc8"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Localization.cs",
+    "Sha256": "2986825d8953c87453321ee4634f710319888a395b93426b296019c3a4760eee"
+  },
+  {
+    "Path": "standalone\\Spire.App\\PlayInteraction.cs",
+    "Sha256": "c2dad2708836543750993383ca02aec93e6d97834285db46058ede58884e03b2"
+  },
+  {
+    "Path": "standalone\\Spire.App\\PlayPerformance.cs",
+    "Sha256": "309ff7450268e57ab2deafc68be872919a9509b196193211795b6e8325ea0ff3"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Program.cs",
+    "Sha256": "01ac409a17afba4a1ddac5572cd4076cb862f20d028e6183bba879dcde08bbf7"
+  },
+  {
+    "Path": "standalone\\Spire.App\\ReferenceLibrary.cs",
+    "Sha256": "5e37b02e175d968779d219bb03725a515c9f07decccbd4092f16a55370461dbd"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Spire.App.csproj",
+    "Sha256": "9a916e9fa9181019d0d18d709a3b71011e757096c111efb6768f607e135dfd8c"
+  },
+  {
+    "Path": "standalone\\Spire.App\\UiChecks.cs",
+    "Sha256": "62e710ab7b6a94d0390836f6ac7355db3e80b34538418ce33d261148fe91b923"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Locales\\cards.zh-CN.tsv",
+    "Sha256": "fc54f0bcd4128536458a18f537e13c80a1ea0a04d0fdb1349108ddf02380c1c7"
+  },
+  {
+    "Path": "standalone\\Spire.App\\Locales\\zh-CN.tsv",
+    "Sha256": "a8d025c578f41077f489cfa29dda18a85b9981250e73a56fcc6a539512bc1196"
+  },
+  {
+    "Path": "standalone\\Spire.Checks\\CharacterChecks.cs",
+    "Sha256": "09a0050c06bf6ae8bff394ad85a2b64a6a4c28a090357098e3a15ea8f3dc7d06"
+  },
+  {
+    "Path": "standalone\\Spire.Checks\\CharacterVectorChecks.cs",
+    "Sha256": "7c91d90499a93c3095307c7973e5ca91e4d088e06d3b43603c6654b8cdcbda25"
+  },
+  {
+    "Path": "standalone\\Spire.Checks\\Program.cs",
+    "Sha256": "cf08e469470cc7e53fecf6d34e3a6f19679067ebd8fe3351ad2a8f811b531e1f"
+  },
+  {
+    "Path": "standalone\\Spire.Checks\\README.md",
+    "Sha256": "b2a9db505a99182e8c9c2719fe0ab1cceacaec46fe3a2f8a53fc6c32c6652c08"
+  },
+  {
+    "Path": "standalone\\Spire.Checks\\Spire.Checks.csproj",
+    "Sha256": "bc15cb793827d431bfad621add9a65c71392540c432dd94533c108374791a045"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Catalog.cs",
+    "Sha256": "4653194c69388d75b0eda29a5586207de9ace953c133bb692d7cc5642c74cce1"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\CharacterCardData.cs",
+    "Sha256": "0f9eb18ffc6670d026ce585edbc21eec7bbf7e6397f7c4b565a6bbf7db3320cb"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\CharacterCards.cs",
+    "Sha256": "4315fcd69b903a0d4d9ac9a58ab9325a4449fdaaa0016566b7f2df4ee7a0f494"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\CharacterCombat.cs",
+    "Sha256": "d4afa55a4ba8562de8887efc8d59d61e84660e3b3ca7d2c7776b10f680ce4788"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\CharacterItemData.cs",
+    "Sha256": "5023517f0cfaa0b9080be17c9704b9e5e38e500cad5488114b14e19abb723bd5"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\CharacterRelics.cs",
+    "Sha256": "6710157a7760d65fa0e465d4e809804ed9ac63e9ba930fab669af594aa848420"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Characters.cs",
+    "Sha256": "16ebc72d8d7845c88a2f7558a5e7533a6cecf42784f853212a6616315ccdd73a"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\ColorlessCombat.cs",
+    "Sha256": "b907dd5364eaa40e1a9dcbb832ee72de19f772c923906f35912e3fb690aed0ec"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Combat.cs",
+    "Sha256": "b4dc1d0c3e2acbbe43889f9db07f6bae5458a9b98c63e08a5c63d39f948b6386"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Contracts.cs",
+    "Sha256": "ea08a6c8ca2d3d96f3193566f2ac680c28d419377cf8902e5dc16606a732e00e"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\DecisionReplay.cs",
+    "Sha256": "b42c9810825a96dbeed6759140966b5123b032cdc86ba8b7165ca14fe5d36ae6"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\DefectCombat.cs",
+    "Sha256": "d857a194c110da1a531595f9443aa94f4ce155883a4b9e56e10e047b616964ee"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\EncounterCatalog.cs",
+    "Sha256": "287c262bb2a73b63bf82ee6428e84b31f7bebe6d79cd572b8e79621b23f7315b"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Encounters.cs",
+    "Sha256": "503937fe7090266cbbb3bb5eb9a4a27a0036bfa3d35d4a3b894cffe42dac9945"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\ExpeditionCheckpoint.cs",
+    "Sha256": "7a2951fd666e168225fbd50c96a077320c6ef6030269ec29db360cd1bf58b9e1"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\ExpeditionMap.cs",
+    "Sha256": "8b98afc6a7ec31a6dbf3c67320594298e4d63841aa4cb2d4116ab509f8efb3c6"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\GameSession.cs",
+    "Sha256": "e6d7e76dca5dbb0715798934d5ee82096277939ba4d493fa759b317ddd2c3f0a"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\NecrobinderCombat.cs",
+    "Sha256": "0565aab3298513c24a36dc311f16919413e91617d637e08ce16f9140faf9c063"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\RegentCombat.cs",
+    "Sha256": "d3df192b2c010863f8d8b1ca351145e84197727ca4fcfeb8501cfbfe64647d6c"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\SilentCombat.cs",
+    "Sha256": "8e4b47ac003d838660c1653741adfda22be587dd546fb33af9dbbb1d82baf37e"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Spire.Core.csproj",
+    "Sha256": "2c50af7651229edd916c2f66868f5b057dbe08bcbfd6017fa5f90d88510290b8"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Content\\characters.items.json",
+    "Sha256": "253b1bb9b4baf5e998921bff35bafd9c510828874276ed7e28e76eb279901eb5"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Content\\colorless.cards.json",
+    "Sha256": "a08b9fc5611601d5013484c07fa7eb7c596ef8ca3659962c34eb220c760adc34"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Content\\defect.cards.json",
+    "Sha256": "a220d6d94631ce4dabc6cf65491cca88cc3bd56d7be3a6fb9c1cf46850622e59"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Content\\necrobinder.cards.json",
+    "Sha256": "269ce2fc0b40fb1a032c55906e78d77e7b9f474ec41771ffa24f16cc52039860"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Content\\regent.cards.json",
+    "Sha256": "263b15384789872b2970c6aa25a9eac1de0ac14cd3152d8ee4de73b9a79d1119"
+  },
+  {
+    "Path": "standalone\\Spire.Core\\Content\\silent.cards.json",
+    "Sha256": "ccf7a8515279ef86aab6e2420b6a4d5390cde100c4c15fffa603990d45eec760"
+  }
+]

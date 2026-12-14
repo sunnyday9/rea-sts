@@ -1,0 +1,44 @@
+{
+  "Date": "2026-10-30T21:09:38.3917723+08:00",
+  "Export": "F:/rea-sts/.verification/continuation-source-review-20261030-2107",
+  "SourceFiles": 101,
+  "SourceHashesUnchangedAfterBuild": true,
+  "OriginalSourceIncluded": false,
+  "OriginalRuntimeIncluded": false,
+  "PlayerDataIncluded": false,
+  "GitHistoryIncluded": false,
+  "CleanExportCiSuccess": true,
+  "CoreChecks": 73,
+  "UiChecks": 28,
+  "RendererFixtures": 176,
+  "VectorCoverage": {
+    "regent": {
+      "Partial": 30,
+      "Complete": 159,
+      "Failed": 0
+    },
+    "silent": {
+      "Partial": 99,
+      "Complete": 112,
+      "Failed": 0
+    },
+    "necrobinder": {
+      "Partial": 122,
+      "Complete": 96,
+      "Failed": 0
+    },
+    "colorless": {
+      "Partial": 25,
+      "Complete": 93,
+      "Failed": 0
+    },
+    "defect": {
+      "Partial": 90,
+      "Complete": 136,
+      "Failed": 0
+    }
+  },
+  "Published": false,
+  "HostedCiRun": false,
+  "FinalReleaseApproved": false
+}

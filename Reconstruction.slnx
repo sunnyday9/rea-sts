@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="standalone/Spire.Core/Spire.Core.csproj" />
+  <Project Path="standalone/Spire.App/Spire.App.csproj" />
+  <Project Path="standalone/Spire.Checks/Spire.Checks.csproj" />
+</Solution>

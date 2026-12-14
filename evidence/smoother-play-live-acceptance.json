@@ -1,0 +1,34 @@
+{
+  "Success": true,
+  "Date": "2026-10-29",
+  "EvidenceType": "native-Windows-Computer-Use-session",
+  "Executable": "F:\\rea-sts\\.verification\\isolated-game-20261029-163344-125\\ReaSpire.exe",
+  "AppSha256": "C1C07C258713388AD26A9BF71BC30376F4D871A7C3C96CAD87C937FC5DE695A6",
+  "CoreSha256": "58259AE706997EE2CB446767F0939AB87357883346A9123E0BC95DF4F1D01B88",
+  "ControlledFixture": "Compatible older independent combat save, with fire/heal/energy potions explicitly added for target checks.",
+  "OldSaveResumed": true,
+  "FireFlaskEnemyOnly": true,
+  "HealingSelfOnly": true,
+  "PotionCancelPreservedInventory": true,
+  "TargetPromptClearedAfterStrike": true,
+  "TooltipDwellObserved": true,
+  "SettingsReturnedToPause": true,
+  "ChineseSwitchRefreshedCachedText": true,
+  "SaveAndQuitExited": true,
+  "NewProcessContinuedExactCheckpoint": true,
+  "Resumed": {
+    "Seed": 14258578,
+    "Hp": 80,
+    "Gold": 99,
+    "Energy": 0,
+    "EnemyHp": 9,
+    "EnemyVulnerable": 2,
+    "Potions": [
+      "heal",
+      "energy"
+    ],
+    "Language": "zh-CN"
+  },
+  "SaveSha256": "0CF18A27EB18CCD946D23D17B5EEA16058CB1C88AB0C5E5C6C77648E6940B455",
+  "Scope": "One controlled native combat action plus potion targeting, feedback, language, quit-flush and exact resume; not a full campaign or measured end-to-end input latency."
+}

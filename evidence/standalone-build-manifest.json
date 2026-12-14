@@ -1,0 +1,50 @@
+{
+  "Application": "REA Spire",
+  "AuthoredSource": "standalone/",
+  "Deployment": "game/",
+  "Independence": "evidence/standalone-independence.json",
+  "EntryPoint": "game/ReaSpire.exe",
+  "ExternalGameDependencies": [],
+  "OriginalAssetsIncluded": false,
+  "MicrosoftPlatformRuntimeBundled": true,
+  "Saves": "game/userdata/",
+  "LiveAcceptance": "evidence/standalone-live-acceptance.json",
+  "UiLanguageChecks": "evidence/ui-language-checks.json",
+  "UiLanguageLiveAcceptance": "evidence/ui-language-live-acceptance.json",
+  "Languages": [
+    "en",
+    "zh-CN"
+  ],
+  "ArchitectureChecks": "evidence/architecture-ui-checks.json",
+  "ArchitecturePerformance": "evidence/architecture-performance.json",
+  "AppSha256": "83c5a6b304f1dc1d4a8c9142feade23573d5d598fd30a3fc902cb4f0d6f98514",
+  "CharacterCoverage": "docs/character-expansion.md",
+  "FullFidelityValidated": false,
+  "PlayerPreservation": "evidence/fidelity-player-preservation.json",
+  "CoreChecks": "evidence/fidelity-core-checks.json",
+  "CoreSha256": "abcceaa530c1bfbcd65248244bd8dc3ae7475eceec7cd5a7c86cbd49c6ee7650",
+  "CurrentLiveAcceptance": "evidence/continuation-native-resume.json",
+  "RendererFixtures": ".verification/ci/renders/render-manifest.json",
+  "CurrentReaEvidence": "evidence/raw/independent-20261030-210337-f63ada",
+  "ContentCounts": {
+    "Potions": 18,
+    "Relics": 51,
+    "Cards": 484,
+    "Characters": 5
+  },
+  "CharacterContentMetadata": "evidence/character-content-metadata.json",
+  "CurrentCoreChecks": "evidence/fidelity-core-checks.json",
+  "CurrentUiChecks": "evidence/fidelity-ui-checks.json",
+  "Updated": "2026-10-30T21:06:45.565549+08:00",
+  "PreviousLiveAcceptance": "evidence/character-expansion-live-acceptance.json",
+  "FidelityProgress": "evidence/fidelity-remediation-progress.json",
+  "CandidateZip": "F:/rea-sts/.verification/packages/ReaSpire-candidate-8a295814.zip",
+  "CleanSourceExport": "evidence/continuation-source-review.json",
+  "PublishedRelease": {
+    "Version": "v0.1.0",
+    "Url": "https://github.com/sunnyday9/rea-sts/releases/tag/v0.1.0",
+    "Commit": "b886e894d8b69778b7b3b8a3f34c223da3695540",
+    "Evidence": "evidence/release-v0.1.0.json",
+    "RootRuntimeReplaced": false
+  }
+}

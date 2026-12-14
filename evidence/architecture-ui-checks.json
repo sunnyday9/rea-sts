@@ -1,0 +1,67 @@
+{
+  "Success": true,
+  "Checks": 12,
+  "Results": [
+    {
+      "Name": "full-card-catalog-and-upgrades",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "all-items-and-mechanics",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "dynamic-messages-and-composed-tooltips",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "enemy-intents-events-and-settings",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "language-setting-roundtrip-and-run-invariance",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "bilingual-layout-reuse-and-invalidation",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "interaction-target-feedback-and-cancellation",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "queued-input-uses-current-painted-frame",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "potion-choices-match-rules",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "checkpoint-capture-is-immutable-and-compatible",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "checkpoint-overlap-latest-state-and-flush",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "checkpoint-failure-preserves-save-and-retries",
+      "Passed": true,
+      "Error": null
+    }
+  ],
+  "Scope": "Localization, prepared layouts, input transitions and real-filesystem checkpoint ordering/failure/retry; not native UI input."
+}

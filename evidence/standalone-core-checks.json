@@ -1,0 +1,226 @@
+{
+  "Success": true,
+  "Tests": 23,
+  "Passed": 23,
+  "Results": [
+    {
+      "Name": "starter-state-and-content",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "strike-damage-energy-and-zone-transfer",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "defend-stacks-and-enemy-block-absorbs",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "player-block-absorbs-before-hp-and-turn-resets",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "vulnerable-last-turn-damage-matches-displayed-intent",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "bash-vulnerable-and-damage-rounding",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "failed-actions-do-not-spend-resources",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "area-attack-hits-every-living-enemy",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "x-cost-and-multi-hit-attacks-account-per-hit",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "offering-exhausts-and-draws-without-duplicating-deck",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "save-reload-preserves-next-random-draw",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "save-reload-preserves-random-attack-choices",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "same-seed-produces-identical-map-and-opening",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "map-rejects-skipped-and-nonadjacent-nodes",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "rewards-are-once-only-and-persist-claimed-state",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "shop-buy-and-removal-are-affordable-and-once-only",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "rest-is-a-single-heal-or-upgrade-choice",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "starting-relic-heals-six-after-victory",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "potions-consume-once-and-reject-invalid-targets",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "three-bosses-progress-through-acts-to-victory",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "lethal-enemy-attack-ends-the-run",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "all-card-definitions-play-or-explicitly-reject-status-cards",
+      "Passed": true,
+      "Error": null
+    },
+    {
+      "Name": "bounded-real-campaign-policy-sweep",
+      "Passed": true,
+      "Error": null
+    }
+  ],
+  "PolicySweep": {
+    "Runs": 12,
+    "Victories": 7,
+    "Defeats": 5,
+    "Results": [
+      {
+        "Seed": 1,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 8,
+        "Actions": 253
+      },
+      {
+        "Seed": 2,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 8,
+        "Actions": 253
+      },
+      {
+        "Seed": 3,
+        "Outcome": "Defeat",
+        "Act": 3,
+        "Floor": 17,
+        "BattlesWon": 6,
+        "Actions": 224
+      },
+      {
+        "Seed": 4,
+        "Outcome": "Defeat",
+        "Act": 2,
+        "Floor": 10,
+        "BattlesWon": 5,
+        "Actions": 179
+      },
+      {
+        "Seed": 5,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 9,
+        "Actions": 224
+      },
+      {
+        "Seed": 13,
+        "Outcome": "Defeat",
+        "Act": 1,
+        "Floor": 8,
+        "BattlesWon": 1,
+        "Actions": 110
+      },
+      {
+        "Seed": 42,
+        "Outcome": "Defeat",
+        "Act": 3,
+        "Floor": 18,
+        "BattlesWon": 8,
+        "Actions": 208
+      },
+      {
+        "Seed": 101,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 12,
+        "Actions": 397
+      },
+      {
+        "Seed": 777,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 9,
+        "Actions": 337
+      },
+      {
+        "Seed": 2026,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 10,
+        "Actions": 327
+      },
+      {
+        "Seed": 4242,
+        "Outcome": "Defeat",
+        "Act": 2,
+        "Floor": 14,
+        "BattlesWon": 6,
+        "Actions": 168
+      },
+      {
+        "Seed": 8675309,
+        "Outcome": "Victory",
+        "Act": 3,
+        "Floor": 24,
+        "BattlesWon": 8,
+        "Actions": 277
+      }
+    ],
+    "Scope": "A deterministic simple policy, without HP/damage injections. Win rate is evidence about this policy rather than a complete balance verdict."
+  }
+}

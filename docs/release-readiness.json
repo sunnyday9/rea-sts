@@ -1,0 +1,24 @@
+{
+  "Version": "0.1.0",
+  "FinalReleaseApproved": true,
+  "Status": "approved-for-playable-release",
+  "AcceptanceDecisionDate": "2026-10-30",
+  "AcceptanceDecision": "The owner authorized publication of the runnable version and explicitly removed balance testing and full character campaigns as release requirements.",
+  "ReleaseScope": "Independent, offline Windows x64 playable release with documented fidelity limits.",
+  "RequiredPublicationChecks": [
+    "Hosted Windows CI passes for the tagged commit.",
+    "Covered assertions have zero failures and meet the coverage baseline.",
+    "The packaged and extracted distribution passes independence checks.",
+    "Only allowlisted independent source and CI-built release assets are published."
+  ],
+  "BalanceTestingRequired": false,
+  "FullCampaignTestingRequired": false,
+  "FullFidelityValidated": false,
+  "KnownLimitations": [
+    "366 of 962 source-derived scenarios retain unverified expectations; 596 are fully asserted.",
+    "Some advanced phase, permanent-card, relic/potion and applier interactions remain partially validated."
+  ],
+  "Multiplayer": "Unsupported; catalogue-only cards are excluded from solo play.",
+  "Fidelity": "Partial, against the retained v0.111.0 research snapshot.",
+  "ProgressDocument": "docs/fidelity-remediation.md"
+}

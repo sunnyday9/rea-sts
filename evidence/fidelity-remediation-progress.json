@@ -1,0 +1,49 @@
+{
+  "Date": "2026-10-30T21:06:45.391096+08:00",
+  "CoreChecks": 73,
+  "UiChecks": 28,
+  "Suites": {
+    "regent": {
+      "Complete": 159,
+      "Failed": 0,
+      "Partial": 30
+    },
+    "silent": {
+      "Complete": 112,
+      "Failed": 0,
+      "Partial": 99
+    },
+    "colorless": {
+      "Complete": 93,
+      "Failed": 0,
+      "Partial": 25
+    },
+    "defect": {
+      "Complete": 136,
+      "Failed": 0,
+      "Partial": 90
+    },
+    "necrobinder": {
+      "Complete": 96,
+      "Failed": 0,
+      "Partial": 122
+    }
+  },
+  "CompleteBehaviorScenarios": 596,
+  "PartialBehaviorScenarios": 366,
+  "TotalBehaviorScenarios": 962,
+  "OriginalRuntimeUsed": false,
+  "NativeCampaignsComplete": false,
+  "FinalReleaseApproved": false,
+  "AppSha256": "83c5a6b304f1dc1d4a8c9142feade23573d5d598fd30a3fc902cb4f0d6f98514",
+  "CoreSha256": "abcceaa530c1bfbcd65248244bd8dc3ae7475eceec7cd5a7c86cbd49c6ee7650",
+  "RendererFixtures": ".verification/ci/renders/render-manifest.json",
+  "CandidateZip": "F:/rea-sts/.verification/packages/ReaSpire-candidate-8a295814.zip",
+  "CandidateSha256": "edc6986919644b7343d03cdde0423668d6221bd959d87ad0205f65b4250aa074",
+  "PlayerPreservation": "evidence/fidelity-player-preservation.json",
+  "NativeEvidenceScope": "One Necrobinder encounter and rewards on the preceding package; current-package Chinese checkpoint resume separately verified. Full native campaigns remain incomplete.",
+  "NativeEncounter": "evidence/continuation-native-encounter.json",
+  "CurrentNativeResume": "evidence/continuation-native-resume.json",
+  "ReaEvidence": "evidence/raw/independent-20261030-210337-f63ada",
+  "CleanSourceExport": "evidence/continuation-source-review.json"
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/sts2/sts2.csproj" />
+  <Project Path="tools/RestoreInitializationSemantics/RestoreInitializationSemantics.csproj" />
+  <Project Path="tests/SerializerCompatibility/SerializerCompatibility.csproj" />
+</Solution>

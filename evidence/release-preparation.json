@@ -1,0 +1,21 @@
+{
+  "Date": "2026-10-30T14:20:48.2621006+08:00",
+  "Status": "local-candidate-preparation",
+  "PublicPushPerformed": false,
+  "TagCreated": false,
+  "GitHubReleasePublished": false,
+  "HostedCiRun": false,
+  "Remote": "https://github.com/sunnyday9/rea-sts",
+  "RemoteHead": "4ee91c1530178b225f1a4322636407acd1ac5750",
+  "LocalCiPassed": true,
+  "RendererScenes": 176,
+  "CleanSourceExport": "F:/rea-sts/.verification/public-source-final-20261030",
+  "TestedExport": "F:/rea-sts/.verification/public-source-review-20261030-b",
+  "CandidateArchive": "F:\\rea-sts\\.verification\\public-source-review-20261030-b\\.verification\\packages\\ReaSpire-candidate-fdcb6581.zip",
+  "CandidateSha256": "fc2eea6dba7d2851fb83bcab206bfe7af825e1bb4d4b9dbc1b227da82774a313",
+  "PackagePayloadChecked": true,
+  "MutatedDistributionRejected": true,
+  "ExtractedPackageIndependence": true,
+  "Readiness": "docs/release-readiness.json",
+  "Scope": "Local execution of prepared workflow commands from independent source export. No original game files or user saves present. Partial fidelity vectors remain partial; no hosted CI or final-release claim."
+}
